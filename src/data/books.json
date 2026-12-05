@@ -163,7 +163,7 @@
     "author": "Jorgenson, Eric",
     "status": "reading",
     "category": "misc",
-    "progress": 69,
+    "progress": 4,
     "dateAdded": "2026-04-02",
     "year": 2026,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438771954/1oz-fDraLLSRZXB-ctALzRAv6UeKvESs_bOI3DqhbfM-imag_IVQNDKV.jpg",
@@ -2547,6 +2547,17 @@
     "spineColor": "#322020"
   },
   {
+    "id": "rw-01m90yhm3z5x9fx9gbejgdqfy2",
+    "title": "The Art of Loving",
+    "author": "Erich Fromm",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-04",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/527832172/UR0apzjgaGGgbfwLHEmbHqJMFBFQQoQkjTzzVy1c2Ck-cove_5KYPZPt.jpg",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
+  },
+  {
     "id": "rw-01kmzxmpcz4v387b333t3nnp9s",
     "title": "The Branded Mind",
     "author": "Erik Du Plessis",
@@ -3533,6 +3544,30 @@
     "spineColor": "#12293f"
   },
   {
+    "id": "rw-01m92hfnj99e52ac7m63625ygg",
+    "title": "7 Strategies for Wealth and Happiness: Power Ideas from America's Foremost Business Philosopher",
+    "author": "Jim Rohn",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2013,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099913/hI-uKvvlQ1SuFVzuRK7AHIWNt3Xj_nG2T69jLOTLHGs-cove_96VHSbs.jpg",
+    "spineColor": "#183252",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92hevn485p1fjegxb9ye0cc",
+    "title": "The Five Major Pieces to the Life Puzzle",
+    "author": "Jim Rohn",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2009,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099880/k3LBTR6QRxKqE3WUvm4znm-C-quOGfBhX71fkRic9yk-cover-cover.jpeg",
+    "spineColor": "#12293f",
+    "foilColor": "#d9bd72"
+  },
+  {
     "id": "rw-01kn74gyzp0daast7ehzkzphtg",
     "title": "Extreme Ownership: How U.S. Navy SEALs Lead and Win",
     "author": "Jocko Willink, Leif Babin",
@@ -3756,6 +3791,30 @@
     "year": 2012,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749622/-OVxBhFLO-S8skwUInEDF-yEa6wZnUxVhjvhXAEcFqc-cove_fkdWGOA.jpg",
     "spineColor": "#6a4444"
+  },
+  {
+    "id": "rw-01m92nefdfpw5tykkx5a50a1jp",
+    "title": "We Who Wrestle with God: Perceptions of the Divine",
+    "author": "Jordan B. Peterson",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2024,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106227/xRLkjHwNNBfU7LREpRtO40xIhYOpN6twV3ibausXm9o-cove_0wlvJET.jpg",
+    "spineColor": "#121e3f",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp9afn5xk8c42tskmszyq",
+    "title": "We Who Wrestle with God: Perceptions of the Divine",
+    "author": "Jordan B. Peterson",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2024,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094631/LZwHWGDzoFoLHU5NLZBJEFoKOlkUSS7As9ykgk_ieKk-cove_PUK02Nk.jpg",
+    "spineColor": "#121e3f",
+    "foilColor": "#d9bd72"
   },
   {
     "id": "rw-01m806a477acre4ej5w00w5zrj",
@@ -5899,6 +5958,76 @@
     "spineColor": "#6a4444"
   },
   {
+    "id": "rw-01m92nf2bfwj00bx689ehyrvjq",
+    "title": "The Knot: Problems Can Be Solved",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106244/WQ5agOpFmXAcJx4tBd3mR4_N-ef_AC2uQq_GHGV2K8g-My__noSiLwn.jpeg",
+    "spineColor": "#20346d",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92nec4xhtbg7x5twvtbtzt3",
+    "title": "Permission Marketing",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 1999,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106223/W917eQFvRnAEn4sBZh7LfuShBLRJo957tOOtwWknQwQ-cover-cover.jpeg",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92ndwvhmf36jvw5fqqzk8wk",
+    "title": "The Song of Significance: A New Manifesto for Teams",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2023,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106214/x1Edt_y6sdrLapVt3HyoBm91ibrN0x68dLUmIoZBdoQ-cove_JojiLEN.jpg",
+    "spineColor": "#343f62",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp9e8wa65ma0k1aw46jse",
+    "title": "The Knot: Problems Can Be Solved",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094627/RmYKRtuU9vN56FrIsKJsqaflTgI3SiDyLnWO9lgmxT0-My__pjw0ER9.jpeg",
+    "spineColor": "#20346d",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp9cygqgb4rdbdyfwhzhd",
+    "title": "The Song of Significance: A New Manifesto for Teams",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2023,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094629/-7BEZDkRCV-Q_Nut95zEHvv2V9fh5naZKj01jPP-70M-cove_1wBWfkU.jpg",
+    "spineColor": "#343f62",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp9bpf185qsk4w7h7ppmw",
+    "title": "Permission Marketing",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 1999,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094628/wDj_sv0bo3N-v7D4207a8JCh3l8nh-PN0SI49401L-0-cover-cover.jpeg",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
+  },
+  {
     "id": "rw-01kn03qzbcy3rtq450q3qdcn1c",
     "title": "Tribes: We Need You to Lead Us",
     "author": "Seth Godin",
@@ -5983,6 +6112,66 @@
     "year": 2009,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744300/NSJxnLDo_8Rjo_6Z7CQRzQEzeXol4R28a_2Fo1nnRDo-cover-cover.jpeg",
     "spineColor": "#3b1c45"
+  },
+  {
+    "id": "rw-01m92g0ajs0t9xsteej9j21a8t",
+    "title": "Unleashing the Ideavirus",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2020,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/41698698/rCQ58VK099rhOsQZjQ9OjYOtdJbejguwxO7u22vA0_c-cover_50soGBP.png",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92fn49jhqfc9k8jqdza7p4z",
+    "title": "We Are All Artists Now",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2012,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/405005339/WXEhQiYwbkd_0zN9xiJ9LrP8EoMEy5r5kPdg5kU0utk-cove_g8X3GeK.png",
+    "spineColor": "#505f1c",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92fn2zmjcccz7wjdta1fh8h",
+    "title": "It’s Your Turn",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2014,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/61091313/3ietCf-_FTJ8x5bPpK12RO16dAkSnaFwfbf4ZrKEdCc-cover_UogvcEh.png",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92fn1nb1rc7qysybd5yd948",
+    "title": "The Bootstrapper’s Bible",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2004,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/32246861/MLuFGwSivkIyKSLXF-SqQdN0J6o2OQQrR_p_Hoecd48-cover_LCtum7O.png",
+    "spineColor": "#70703d",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92fn0bqdhmcgz9fr2b8v3ee",
+    "title": "Stop Stealing Dreams (What Is School For?)",
+    "author": "Seth Godin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2015,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/71282431/pudqyB3rp_W4BmXPlHl9xP6tmwJHIJMylsmYjfgiyc8-cover_VDuj7NG.png",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
   },
   {
     "id": "rw-01kn03qagvegb838k6j03tjx18",
@@ -6482,6 +6671,102 @@
     "spineColor": "#6a4444"
   },
   {
+    "id": "rw-01m92hk4gk7669y0qfg80syyjs",
+    "title": "Unshakeable: Your Financial Freedom Playbook",
+    "author": "Tony Robbins",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2017,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528100009/gXbl60a1ALifLraLjfq2fn_NNQLPETudDLVlhCu4v8A-cover-00010.jpeg",
+    "spineColor": "#322020",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp94zjdb12dq2rx4bcbs0",
+    "title": "Unshakeable: Your Financial Freedom Playbook",
+    "author": "Tony Robbins",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2017,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094626/LmlmgMCkO2l4K0kNTQsf8ZI4T-mf8SNSZJSEYiXKZEI-cover-00010.jpeg",
+    "spineColor": "#322020",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92nehevwk6khp4ssd5bmxqp",
+    "title": "The Holy Grail of Investing",
+    "author": "Tony Robbins and Christopher Zook",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2024,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106230/MB8tWbSXFOG03uByXMkqyTobSJjBCemoH4jCHgi2zrs-cove_dQzF1YL.jpg",
+    "spineColor": "#322020",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp993m63grwyhkm23m4sn",
+    "title": "The Holy Grail of Investing",
+    "author": "Tony Robbins and Christopher Zook",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2024,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094630/iObKPS2JGv9HbYrqW3BvXQRBbLRPkNPS8ln0gRpH0yQ-cove_rxLQ7YS.jpg",
+    "spineColor": "#322020",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92nfvhe7k64ta09k4vzdxd3",
+    "title": "Life Force",
+    "author": "Tony Robbins and Peter H. Diamandis",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2022,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106251/oFwm0JhqZTWe1LJnw3_qVdjLuZw3bVaYoPmNJptmR9I-cove_CBC5deq.jpg",
+    "spineColor": "#2e5780",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92dp97sa9b3046ebgvvc1h9",
+    "title": "Life Force",
+    "author": "Tony Robbins and Peter H. Diamandis",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2022,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094632/SMTe4hbzUqKckYkPqNHACE0Ajwe5CQ3BGrXb-TcL8TU-cove_FyqsYiu.jpg",
+    "spineColor": "#2e5780",
+    "foilColor": "#e8d9a8"
+  },
+  {
+    "id": "rw-01m92ngy9cmdete435k0wd8xek",
+    "title": "The Path: Accelerating Your Journey to Financial Freedom",
+    "author": "Tony Robbins and Peter Mallouk",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2020,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528106279/-9XpJhU-oCskwL8NPcqA8pCBwY3wW-sAsdnaAE-o0wQ-cover-cover.jpeg",
+    "spineColor": "#12293f",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92dp969vtk9w1xtm3hk3e2p",
+    "title": "The Path: Accelerating Your Journey to Financial Freedom",
+    "author": "Tony Robbins and Peter Mallouk",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2020,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094625/FU5UJp7EosbVNxQEiSFcOdgtrZrRFALavhpR_u1Ko0s-cover-cover.jpeg",
+    "spineColor": "#12293f",
+    "foilColor": "#d9bd72"
+  },
+  {
     "id": "rw-01kn0bbr0mn3h7h5znnq566kza",
     "title": "Think and Grow Rich",
     "author": "Unknown",
@@ -6705,8 +6990,7 @@
     "dateAdded": "2026-12-03",
     "year": 2014,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/527244610/Boz2pS4tNRLjPdP_YCKzB6lLyNM9eWXCZXXr5R7YKyY-cove_uWXRc2H.jpg",
-    "spineColor": "#322020",
-    "foilColor": "#d9bd72"
+    "spineColor": "#322020"
   },
   {
     "id": "rw-01m8vvh6ngts5c9dk37gbzfyv8",
@@ -6759,6 +7043,42 @@
     "year": 2018,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/770442/Uu-iPMq0gPxujEvyGsF59EAJipiKwYser8rwpFBVI04-cover-770442.png",
     "spineColor": "#1e4c66"
+  },
+  {
+    "id": "rw-01m92hfs46y8aqfca1wn54akjr",
+    "title": "Secrets of Closing the Sale",
+    "author": "Zig Ziglar",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 1983,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099915/pZL6C8-m5Gm8jDkOxdgtyEI34C47ea8DQkjpuG1Q4yE-cove_qTcfWLc.jpg",
+    "spineColor": "#742822",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92hesx9sd5p48vrjfkc8hz7",
+    "title": "See You at the Top",
+    "author": "Zig Ziglar",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2010,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099878/czkcs3n1FUoO5UMB4a0Ap1i2iL20jRBfdXKhWfWOPwo-cover-cover.jpeg",
+    "spineColor": "#142f44",
+    "foilColor": "#d9bd72"
+  },
+  {
+    "id": "rw-01m92heqmgt6bbvskwceab9e4r",
+    "title": "Born to Win",
+    "author": "Zig Ziglar",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-05",
+    "year": 2014,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099877/0edqLPeUtOQLBp-3Ashd-XrFIePH_7k0BPjUP0V8Fho-cover-cover.jpeg",
+    "spineColor": "#6a4444",
+    "foilColor": "#e8d9a8"
   },
   {
     "id": "rw-01knj5cn51p9jt9z4tqmyqjm69",
