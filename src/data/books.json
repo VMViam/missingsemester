@@ -760,11 +760,11 @@
   },
   {
     "id": "rw-01knc8qbjpyks6jht3btwxwm0c",
-    "title": "The Dhammapada: The Buddha's Path Of Wisdom",
+    "title": "The Dhammapada: The Buddha's Path of Wisdom",
     "author": "Acharya Buddharakkhita",
     "status": "to-read",
     "category": "misc",
-    "dateAdded": "2026-04-04",
+    "dateAdded": "2026-12-09",
     "year": 2000,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511717/_dSBGuDFXnM0swhWxxA-CkrVrZ1lyNThQJdwZex3J2c-cove_yxS5kFl.png",
     "spineColor": "#867627"
@@ -1530,6 +1530,18 @@
     "category": "misc",
     "dateAdded": "2026-10-27",
     "year": 2010
+  },
+  {
+    "id": "rw-01kmzxq6vdy361cn1gtdk0nrwm",
+    "title": "Switch: How to Change Things When Change Is Hard",
+    "author": "Chip Heath, Dan Heath",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-09",
+    "year": 2010,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/3826375/hcsVIAVzbiFbU35y52n1E-VyTqvR2c7-VmJAWfaKyTs-cover-3826375.png",
+    "spineColor": "#283f6d",
+    "foilColor": "#d9bd72"
   },
   {
     "id": "rw-01kn74h9d5kx0xnznne2xhsjf2",
@@ -3866,7 +3878,7 @@
   },
   {
     "id": "rw-01knc8r1qmp0cnyb5qan768mmp",
-    "title": "Live The Power",
+    "title": "The Power of Your Subconscious Mind",
     "author": "Joseph Murphy",
     "status": "to-read",
     "category": "misc",
@@ -4513,6 +4525,16 @@
     "spineColor": "#6a4444"
   },
   {
+    "id": "rw-01kn0570bv9ac1z5qt96yxrp8z",
+    "title": "Managing Humans",
+    "author": "Michael Lopp",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-03-30",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747618/6EDE0DPgsp_B-9KwXj8Fw203ub95J9FxiCUiPkmPkJg-my_c_tTd0aMF.jpg",
+    "spineColor": "#6a4444"
+  },
+  {
     "id": "rw-01kn059fx3sy2fbb3y3dmx9xam",
     "title": "Ready, Fire, Aim: Zero to $100 Million in No Time Flat",
     "author": "Michael Masterson",
@@ -4522,16 +4544,6 @@
     "year": 2008,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747769/168uGDVT_qj-mFjLM75Xh1NiKk1prIcXszFgNDKTaJg-cover-cover.jpeg",
     "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01kn0570bv9ac1z5qt96yxrp8z",
-    "title": "Managing Humans",
-    "author": "Michael Mayberry",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747618/6EDE0DPgsp_B-9KwXj8Fw203ub95J9FxiCUiPkmPkJg-my_c_tTd0aMF.jpg",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn07xq1tjw0zq14zf9hbdm6d",
@@ -6666,17 +6678,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01m92dp94zjdb12dq2rx4bcbs0",
-    "title": "Unshakeable: Your Financial Freedom Playbook",
-    "author": "Tony Robbins",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2017,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528094626/LmlmgMCkO2l4K0kNTQsf8ZI4T-mf8SNSZJSEYiXKZEI-cover-00010.jpeg",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01m92nehevwk6khp4ssd5bmxqp",
     "title": "The Holy Grail of Investing",
     "author": "Tony Robbins and Christopher Zook",
@@ -6997,6 +6998,17 @@
     "year": 2011,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754889/f8LvmCRTWih7JnkcByRQU-GZ6aCr-__bZxiXECJGrP8-cove_NZDdoWE.png",
     "spineColor": "#715436"
+  },
+  {
+    "id": "rw-01m9d4t60g422wv2njyf3caqqv",
+    "title": "The Parent's Tao Te Ching",
+    "author": "William Martin",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-09",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/529574645/NpTsMn83UPJngAfckK2ffdCOigsPdUH5bjFacWUoEDI-cove_tNdI3b2.jpg",
+    "spineColor": "#868627",
+    "foilColor": "#e8d9a8"
   },
   {
     "id": "rw-01m8673x0e72jckgxbd9gbzz0r",
