@@ -2536,6 +2536,18 @@
     "spineColor": "#277186"
   },
   {
+    "id": "rw-01m9kmvtvyd3payq783jc9m5qw",
+    "title": "The Anthology of Balaji",
+    "author": "Eric Jorgenson",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-12-11",
+    "year": 2023,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/530779407/NZTxZMTy9iHQkLpz7YVFtG3v5CemdRDeV0duGSn_cBg-cove_QpEC2iZ.jpg",
+    "spineColor": "#12293f",
+    "foilColor": "#d9bd72"
+  },
+  {
     "id": "rw-01kn03zrywwwszqvsvvrqz4g0g",
     "title": "How Google Works",
     "author": "Eric Schmidt",
