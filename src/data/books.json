@@ -163,7 +163,7 @@
     "author": "Jorgenson, Eric",
     "status": "reading",
     "category": "misc",
-    "progress": 4,
+    "progress": 15,
     "dateAdded": "2026-04-02",
     "year": 2026,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438771954/1oz-fDraLLSRZXB-ctALzRAv6UeKvESs_bOI3DqhbfM-imag_IVQNDKV.jpg",
@@ -5042,8 +5042,7 @@
     "category": "misc",
     "dateAdded": "2026-12-22",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534866881/BqnfgEAc05KODP-PFuwsovclSHSNu2eZn0naQlqHKfI-cove_ohi8zB0.png",
-    "spineColor": "#868627",
-    "foilColor": "#e8d9a8"
+    "spineColor": "#868627"
   },
   {
     "id": "rw-01maf87tw7ffcyndas64wqsf8j",
@@ -5054,8 +5053,7 @@
     "dateAdded": "2026-12-22",
     "year": 2022,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534866760/tkHFvoIzaqexQ2RljWyMzeI1J1mVp3vbyvM4Ys_XkI8-imag_Kq0DlQX.jpg",
-    "spineColor": "#183e52",
-    "foilColor": "#d9bd72"
+    "spineColor": "#183e52"
   },
   {
     "id": "rw-01kn05jr4e52efsdm2yqwe2pmw",
