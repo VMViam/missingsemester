@@ -1,17 +1,5 @@
 [
   {
-    "id": "rw-01kn00g6v6fe1j3rtr189aaphm",
-    "title": "Mein Kampf",
-    "author": "Adolf Hitler",
-    "status": "reading",
-    "category": "misc",
-    "progress": 1,
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438733930/O8fl0DLW7cF15cs6XxJ7nKN95JL9JCsKysWkyaB8i8o-cove_erj8Bxr.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kgcgmghjvkbf8qzqyw22jxfz",
     "title": "Designing Your Life",
     "author": "Bill Burnett",
@@ -22,18 +10,6 @@
     "year": 2016,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/415605651/omBSLtwQdN8Wo93wLl1daH_918D95qyfwAbjFnxs-Q4-cove_lE55b8L.jpg",
     "spineColor": "#387575"
-  },
-  {
-    "id": "rw-01knc8q992xgdgdx5e1ahs6kga",
-    "title": "The Consolation Of Philosophy",
-    "author": "Boethius",
-    "status": "reading",
-    "category": "misc",
-    "progress": 8,
-    "dateAdded": "2026-04-04",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/261503941/9HlTIt2kVmlf5QgKIVdIx8THFN9H-6waLyprf2DHNto-cove_4ZCqlVz.png",
-    "spineColor": "#3f1212"
   },
   {
     "id": "rw-01kfh2j2jsx7z1kvvxx0x5f3kh",
@@ -122,42 +98,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01m7g04m2a2cnz1d744466q41v",
-    "title": "Zen Pencils. Volume Two, Dream the Impossible Dream",
-    "author": "Gavin Aung Than",
-    "status": "reading",
-    "category": "misc",
-    "progress": 7,
-    "dateAdded": "2026-11-15",
-    "year": 2021,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/520375680/BWE_5b4QFCi9J0hGS_gZ3Vo6eCOI0QMzkwppdUj08vI-cove_gPBMXeu.png",
-    "spineColor": "#6a6a44"
-  },
-  {
-    "id": "rw-01kn74kg4e5dw07753hsqr41f5",
-    "title": "Zen Pencils",
-    "author": "Gavin Aung Than",
-    "status": "reading",
-    "category": "misc",
-    "progress": 10,
-    "dateAdded": "2026-04-02",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439825713/J_J-XMGyHQ7_9CmV1V8hWdUJCywOhoZZh40DbDraDyA-cove_Lczvinh.png",
-    "spineColor": "#7b3e24"
-  },
-  {
-    "id": "rw-01knc8nn2a1yq9c5p1xfgs97n2",
-    "title": "As A Man Thinketh",
-    "author": "James Allen",
-    "status": "reading",
-    "category": "misc",
-    "progress": 20,
-    "dateAdded": "2026-04-04",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511586/ltSMsJFJWP6y_IxkNnmKrNnhsbPRczYFuPRB0dCPmp4-cove_xj7Crb6.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn7410x7xwr8we0a89j5rpb8",
     "title": "The Book of Elon: A Guide to Purpose and Success",
     "author": "Jorgenson, Eric",
@@ -194,18 +134,6 @@
     "spineColor": "#123f3f"
   },
   {
-    "id": "rw-01knjamqz8vnxgrthfh1rzebvk",
-    "title": "Practical Intelligence",
-    "author": "Karl Albrecht",
-    "status": "reading",
-    "category": "misc",
-    "progress": 1,
-    "dateAdded": "2026-04-06",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441201723/Y8YgGdwuoKo4ha7JjmrjMrerzXNC0g58PH3dG0oTgko-cove_Z1yduEX.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kgy4fps7emhxp4b9c9er1mh6",
     "title": "Psycho-Cybernetics: Updated and Expanded",
     "author": "Maxwell Maltz",
@@ -215,18 +143,6 @@
     "dateAdded": "2026-02-08",
     "year": 2015,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/418409825/ln8pxLQVORbmOPmhD0CodT70-ZAeEkwNgn7Vk4gFDi4-cover-cover.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01khdprgtj4px735sgwbzs03e2",
-    "title": "How To Get Rich (Without Getting Lucky)",
-    "author": "Naval",
-    "status": "reading",
-    "category": "misc",
-    "progress": 4,
-    "dateAdded": "2026-03-30",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/860068/7pEf1iyNjSGDCh7MPio2AkMELbyPFpUfyU7m2aGEbd4-cover-860068.png",
     "spineColor": "#6a4444"
   },
   {
@@ -323,18 +239,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn0a9f6ddvs4rrtt1g2fj7my",
-    "title": "Self-Discipline In 10 Days",
-    "author": "Theodore Bryant, MSW",
-    "status": "reading",
-    "category": "misc",
-    "progress": 12,
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/18189797/4qFdTl_xVp3araCpJBUsQzuBhu1M9iZvs9nqIvQ8JUk-cover_uRIsaY9.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knjamhykf8gfpqn4bjw8wb0h",
     "title": "The World is Flat",
     "author": "Thomas Friedman",
@@ -345,30 +249,6 @@
     "year": 2006,
     "coverUrl": "https://covers.openlibrary.org/b/id/10160383-L.jpg",
     "spineColor": "#80572e"
-  },
-  {
-    "id": "rw-01knc8r7ggnf3qx7aaqggen1md",
-    "title": "Walden",
-    "author": "Thoreau",
-    "status": "reading",
-    "category": "misc",
-    "progress": 1,
-    "dateAdded": "2026-04-04",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/131828721/ZIZ_J9DLrR3u7P1Pl2NNAY4axJ5u_eIWxpuGCnt-OQM-cove_sPdRsgx.png",
-    "spineColor": "#335142"
-  },
-  {
-    "id": "rw-01kn05vf158gkydc43y1ef7p13",
-    "title": "The Tao Of Seneca",
-    "author": "Tim Ferriss",
-    "status": "reading",
-    "category": "misc",
-    "progress": 33,
-    "dateAdded": "2026-03-30",
-    "year": 2022,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749562/qo6BEjbnb5ylxSB5gkipxN7qpHa-fi8WEHEaQYq7C7g-cove_ZVbRwty.png",
-    "spineColor": "#4b1623"
   },
   {
     "id": "rw-01kgd8rn6rhrqcmxyc34z50hp4",
@@ -530,26 +410,14 @@
     "spineColor": "#846d2a"
   },
   {
-    "id": "rw-01m5zgjz8z9rz27w1kpx680f6q",
-    "title": "A Manual of Vaishnava Etiquette and Lifestyle",
+    "id": "rw-01knj3gfzjrnnqmtf6vz4hh8e8",
+    "title": "The Perfection of Yoga",
     "author": "A. C. Bhaktivedanta Swami Prabhupada",
     "status": "to-read",
     "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513153120/LKL11myolxSIxE5TzF8PrXwFPuTEVlwP2deng1-BoVA-cove_Hn3zwTo.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxmw0vjva5qxcpz8b9c3yy",
-    "title": "The Buying Brain: Secrets For Selling To The Subconscious Mind",
-    "author": "A. K. Pradeep",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/316699583/SRGftYSSSPK_LlJ1wtzRkOr7tciswk4DoHg2LgcQFsA-cove_0Wx5MJl.png",
-    "spineColor": "#12123f"
+    "dateAdded": "2026-04-06",
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441182876/ADqbSBz0btPT8waG_rRXZSDxilDq2vq9nQ3hAX45iOY-cover-cover.jpeg",
+    "spineColor": "#865727"
   },
   {
     "id": "rw-01knanjy5q3jaze1v8z9wtahae",
@@ -684,37 +552,15 @@
     "spineColor": "#6d5820"
   },
   {
-    "id": "rw-01kn0c68eyjmm6xzv57n0ymxjj",
-    "title": "Mukunda-Mala-Stotra",
-    "author": "A.C. Bhaktivedanta Swami Prabhupada",
+    "id": "rw-01kn059wqjr8h5wbcwv1cyk2br",
+    "title": "Predictable Revenue: Turn Your Business Into A Sales Machine With The $100 Million Best Practices Of Salesforce.com",
+    "author": "Aaron Ross and Marylou Tyler",
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438768678/POqX-Y0Up89_YAfybkHOhOt4_2pxid3BgGcAmrBCde4-cove_iwuXRA1.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0c66fy57hmg2977jwtmen9",
-    "title": "The Laws Of Nature: An Infallible Justice",
-    "author": "A.C. Bhaktivedanta Swami Prabhupada",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438768655/O2tLKemluPWFWdsk0MRzfGMN96hlBRsLMWDw1yUQYmg-cove_8xhirdu.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bvjtnvjs8rzvhyexs7v79",
-    "title": "Message Of Godhead",
-    "author": "A.C. Bhaktivedanta Swami Prabhupada",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767985/zWI5dLKki0Ch9xbO5cKffn-ffXMu8O8FRnBUgFyWUX8-cove_MMy5R1N.png",
-    "spineColor": "#6a4444"
+    "year": 2011,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747806/2KOgoZ1Y6kwwLxRsWvoEp_gVH3Q5pr6WmJcG0zJ5srQ-cove_GSKX1Fd.jpg",
+    "spineColor": "#322020"
   },
   {
     "id": "rw-01kg80pdss0q4zxg8es18gq0gb",
@@ -757,17 +603,6 @@
     "year": 2024,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522129384/OYJgn1FheJzmFwisbunL2hbm8E5_OQwju77CrsM8fh8-data_I2bXUiW.jpg",
     "spineColor": "#1c425f"
-  },
-  {
-    "id": "rw-01knc8qbjpyks6jht3btwxwm0c",
-    "title": "The Dhammapada: The Buddha's Path of Wisdom",
-    "author": "Acharya Buddharakkhita",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-09",
-    "year": 2000,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511717/_dSBGuDFXnM0swhWxxA-CkrVrZ1lyNThQJdwZex3J2c-cove_yxS5kFl.png",
-    "spineColor": "#867627"
   },
   {
     "id": "rw-01kn03rkb6fqxp6sthztqjz0rk",
@@ -866,60 +701,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn01rjz0y7fdxc8prqc77vfe",
-    "title": "Body Language",
-    "author": "Allan Pease",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/119135063/VLTJI-MX_mU0GbGMmgyN8GzniV5nOlgJTUkpW8CF0Tw-cove_mbn6mrA.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07bkpp5jrqaem2zfnea5jb",
-    "title": "Why Men Don't Listen & Women Can't Read Maps",
-    "author": "Allan Pease, Barbara Pease",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754930/EWOJsNXt8_uohfTxusW4o1I8vxVzIHsxxpmqLqUajbY-cove_BgfsGja.png",
-    "spineColor": "#224174"
-  },
-  {
-    "id": "rw-01kn01s234dt4y58796adhamt0",
-    "title": "The Definitive Book Of Body Language",
-    "author": "Allan Pease, Barbara Pease",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/1233036/LqxSB4-DgzHyBcNatksVW14Bz0kufgk-PDlIV4VUv6s-cover-1233036.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn03ypz7z7pc2y6ys6j3jccm",
-    "title": "Future Shock",
-    "author": "Alvin Toffler",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744869/pJzbweA8neI5-0Rh5SKyF1GjPkB9fcfYGO7KnK4pDIc-cove_MlakDx7.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn05t8qd9cp9wz6wjyry24gm",
-    "title": "The Idea Of Justice",
-    "author": "Amartya Sen",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/36978603/qMFUia6sIVGEQymylqHZ7uKdkdNWk4hAEhH1bxAEntE-cover_xBiMyAe.png",
-    "spineColor": "#121e3f"
-  },
-  {
     "id": "rw-01kn7409181v6c8t340s26a2td",
     "title": "Peak: Secrets from the New Science of Expertise",
     "author": "Anders Ericsson",
@@ -1007,17 +788,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn0bcw7ceykrasvmzegcsjex",
-    "title": "How To Live On 24 Hours A Day",
-    "author": "Arnold Bennett",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/194828920/StiaLlwpPxJqYo4srdm2BKbE6qfzzBUj8NYc1OLcsSc-cove_2vYjSZz.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn00cyh60c7dj3rpqd97jtt7",
     "title": "Total Recall: My Unbelievably True Life Story",
     "author": "Arnold Schwarzenegger",
@@ -1051,78 +821,12 @@
     "spineColor": "#661e47"
   },
   {
-    "id": "rw-01kn01vrjv01xm3d65whh36h6n",
-    "title": "Show Your Work!",
-    "author": "Austin Kleon",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/17170823/gBdbWIwND-NIex9JCkj2nnJWrmZUMTGa7AI7t_8CS-E-cover_Tx0upyJ.png",
-    "spineColor": "#6d6320"
-  },
-  {
-    "id": "rw-01knc8ntxxsqjzqm5jkra08ps9",
-    "title": "Atlas Shrugged",
-    "author": "Ayn Rand",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2001,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511593/p8j8JzHoxsnxnlS-ZNfEhRY-XI9GJRnPqveCf1kCT3o-cove_nnXpDj6.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m7th6h4m53psqc1c4bp35x4p",
-    "title": "Learn Like a Pro: Science-Based Tools to Become Better at Anything",
-    "author": "Barbara Oakley, Olav Schewe",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2021,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100470/fjbft5eSYGxR3ntV_Ge4uvKgWPS8Slewmc7RFY6pMoY-cove_U73vmq1.png",
-    "spineColor": "#1a4959"
-  },
-  {
-    "id": "rw-01m7th3s8gys8ret2mye1359te",
-    "title": "A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)",
-    "author": "Barbara Oakley",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100229/hSvC7PGq0oVDQCQ4YmP7tuofiM4Nii2rBtRr4jB80jY-cove_yfMymMn.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m7tnrd1zd9mtnpp0avrzzf47",
     "title": "Uncommon Sense Teaching Practical Insights In Brain Science To Help Students Learn",
     "author": "Barbara Oakley",
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-11-19"
-  },
-  {
-    "id": "rw-01kmzxp5v8r2q8tk9en71fy81s",
-    "title": "The Paradox Of Choice",
-    "author": "Barry Schwartz",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/51087139/_AmMLSiB3aocSK9lVjVdYKZUbB9dpza20Gor9s-TAog-cover_NErJ6iI.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn03nym1czgkby1k51ew69kr",
-    "title": "Getting Real",
-    "author": "Basecamp",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/2844630/WXjx-kB1DJRUHupK7BTn3ZKZuQ2Y7XQQwunqZMH8CuA-cover-2844630.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m5z9pjdt0vwc20m11ztaqm9q",
@@ -1134,50 +838,6 @@
     "year": 2010,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513130946/A0Mjz3Nj6Akqq4olnptuY6Lq9zxbuxETDaZAHo35xbs-cover-cover.jpeg",
     "spineColor": "#1e2c66"
-  },
-  {
-    "id": "rw-01kn04mjq21vw2jx74dwry43xy",
-    "title": "The Hard Thing About Hard Things: Building A Business When There Are No Easy Answers",
-    "author": "Ben Horowitz",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/27981533/xC0n5ub56OFFynH8scSfx-G34Db0N3zQ_nJWojiN3Hc-cover_NytjMBB.png",
-    "spineColor": "#3f1212"
-  },
-  {
-    "id": "rw-01kn03zc2wwe2zwa76t36k0vaj",
-    "title": "The Accidental Billionaires: The Founding of Facebook A Tale of Sex, Money, Genius and Betrayal",
-    "author": "Ben Mezrich",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744903/9YyK67QRV0jG33EhBaLWVYP8jcstLpuVanP4jdoxToA-cove_j7P3GdT.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knc8q79gjx1fytbrbqk7rarr",
-    "title": "The Autobiography Of Benjamin Franklin",
-    "author": "Benjamin Franklin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511712/DttNlSKmDD2ghYDvvzxMRXicxD6rrrpIGrhO5UK_v1c-cove_x6GAkgU.png",
-    "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01kn04adfb11rgr7848gh7m7e2",
-    "title": "The Intelligent Investor",
-    "author": "Benjamin Graham",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/28009268/rYSCcQWUg8gsatltBKkycOFZ2iG1X_ag7E_rFT1Iagk-cover_Hvku3jt.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn04vqxse1376a1f1rnqxn2t",
@@ -1212,17 +872,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01m5c2gjfb99rrf9f9vs6kgtjv",
-    "title": "Do One Thing Different: And Other Uncommonly Sensible Solutions to Life’s Persistent Problems",
-    "author": "Bill O’Hanlon",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-20",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/45481276/gUCRYaHqcxukkwZiaMY919gzRCnEjsYoIgHHy9wT3OU-cover_1UXIp55.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knhmp6hjk05vxz6y3m9xj2tr",
     "title": "The Score Takes Care of Itself",
     "author": "Bill Walsh",
@@ -1254,17 +903,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn0bf5bwq7jxbja2dzf8tfvw",
-    "title": "Radical Honesty",
-    "author": "Brad Blanton",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/91755764/MY7hSJBPR0o8gjjl2tHnEK6x67jaAfZDnH6l09wJcqQ-cover_LA2rn8u.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m85y63mbey4h34amptvtqjfb",
     "title": "Tell It Slant",
     "author": "Brenda Miller",
@@ -1285,28 +923,6 @@
     "year": 2012,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522905959/pBVi3xpyaQS51fBkXqIhPrduExrkGg2185Yhs6XMa7k-cover-cover.jpeg",
     "spineColor": "#276786"
-  },
-  {
-    "id": "rw-01m7th4e3wcjy8t2g6a7hebw8f",
-    "title": "Change Your Thinking, Change Your Life: How to Unlock Your Full Potential for Success and Achievement",
-    "author": "Brian Tracy",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100296/C_Dd2UA51OTzYBsfwnn7ISsK8bxC5V27CZhKOplzA_g-cove_u3tbkbS.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knhxh74xnmtar89xn94ty30m",
-    "title": "Maximum Achievement: Strategies And Skills That Will Unlock Your Hidden Powers To Succeed",
-    "author": "Brian Tracy",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441117923/wTH3pDdREpsT20tOR4p-4rgfuJtGmDp1Lo-MhwwjV6w-cove_sSaEWwN.png",
-    "spineColor": "#12123f"
   },
   {
     "id": "rw-01m7trjcy1gryfkg5mg8g6a8sf",
@@ -1339,17 +955,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn040na5q03cdm64efe5j2x2",
-    "title": "The Fortune at the Bottom of the Pyramid",
-    "author": "C.K. Prahalad",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744968/uYjJ9hPhjlFvyI-f3KbmHDFNDuFEtxX9cjraoxoATwQ-cove_Ix3Gcam.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn0554tqrwhfeyfx3r7hfz4g",
     "title": "The Charisma Myth: How Anyone Can Master the Art and Science of Personal Magnetism",
     "author": "Cabane, Olivia Fox",
@@ -1361,17 +966,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn74gw1scn78fe6f75jf2yfn",
-    "title": "Deep Work: Rules For Focused Success In A Distracted World",
-    "author": "Cal Newport",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2016,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/2437077/aEQPlWujgMn8Gwd0LDmpwSBC3JKEb-lverfGpmf1aNw-cover-2437077.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01kn73z4vr9nh92v2asn45r07d",
     "title": "Digital Minimalism",
     "author": "Cal Newport;",
@@ -1381,17 +975,6 @@
     "year": 2019,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439823018/gdPH1sYeX_bsTwbZiwi5TrxpqOPORGZR4wEWMF63_Fo-cove_iF5Iu0a.jpg",
     "spineColor": "#6d5e20"
-  },
-  {
-    "id": "rw-01kn07wt3peg1tejx80w7bwejw",
-    "title": "Secrets Of The Alpha Man",
-    "author": "Carlos Xuma",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756334/KbK3H5Xi_Ze5w4FpYbi5XMFpTE1OKIKA5qOuNYVqRXM-cove_SmCO8xI.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn0a9cgre6r7139xsjprav3b",
@@ -1444,39 +1027,6 @@
     "dateAdded": "2026-11-24",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/523650266/gvxE_-dkcX1Ch9p4wAjSTzvlf8C6nsqnVXPa19zat7I-npp-_n1FeVT7.jpg",
     "spineColor": "#70703d"
-  },
-  {
-    "id": "rw-01kn06454tr3wvxvmz9sny3pfp",
-    "title": "Origin Of Species",
-    "author": "Charles Darwin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/118136926/ah6YsCmMwAcVdjORo3k8qJsGeIJHlZZJc_2WWPTq03M-cove_oBh22uM.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn74jdgj1wt4y115hdv9pq86",
-    "title": "The Power Of Habit",
-    "author": "Charles Duhigg",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2012,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/256471031/_e0aVVvBDwVYxGYRN4ue5Q6mAZrrYz3ShkoTUUHbrm0-cove_mUTrrQz.png",
-    "spineColor": "#827a26"
-  },
-  {
-    "id": "rw-01kn74jays1phnr0y24rbznc8d",
-    "title": "The Master Key System",
-    "author": "Charles F. Haanel",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19019356/IZshAm8KAAMxfV8xL4fh--BPko7uvp-IMDM31MqhkU4-cover_d6j3t4J.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn04a30en0m3zeewmjzvxzd2",
@@ -1532,28 +1082,6 @@
     "year": 2010
   },
   {
-    "id": "rw-01kmzxq6vdy361cn1gtdk0nrwm",
-    "title": "Switch: How to Change Things When Change Is Hard",
-    "author": "Chip Heath, Dan Heath",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-09",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/3826375/hcsVIAVzbiFbU35y52n1E-VyTqvR2c7-VmJAWfaKyTs-cover-3826375.png",
-    "spineColor": "#283f6d"
-  },
-  {
-    "id": "rw-01kn74h9d5kx0xnznne2xhsjf2",
-    "title": "Hyper Focus How To Be More Productive In A World Of Distraction",
-    "author": "Chris Bailey",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/4952703/51Q4kJUgdNSc1yW7erg47FIXNWnn5r4G-8fjmBwtuk8-cover-4952703.png",
-    "spineColor": "#661e24"
-  },
-  {
     "id": "rw-01kn03z1xj6sm1qggeh5634d67",
     "title": "The $100 Startup: Reinvent the Way You Make a Living, Do What You Love, and Create a New Future",
     "author": "Chris Guillebeau",
@@ -1587,17 +1115,6 @@
     "spineColor": "#6d5820"
   },
   {
-    "id": "rw-01kn0bk2xe4nap9jjb11rg04rb",
-    "title": "Your Forces And How To Use Them",
-    "author": "Christian Larson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767290/-S7XqgKVeEtZExGEElG857a4KEcxcNqL3ybX9Qr0qLo-cove_vy0v6bR.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kmzxf5fhd8bcx69rptfnxa54",
     "title": "The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us",
     "author": "Christopher Chabris",
@@ -1617,6 +1134,17 @@
     "dateAdded": "2026-11-19"
   },
   {
+    "id": "rw-01kn05xftz9y0wz5jzh8w33q94",
+    "title": "God Is Not Great: How Religion Poisons Everything",
+    "author": "Christopher Hitchens",
+    "status": "to-read",
+    "category": "misc",
+    "dateAdded": "2026-03-30",
+    "year": 2007,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749703/gubavV8btXienV1yTx7GG-SNDg-EOQN_CFzHegJLD3M-cove_rlMEDLk.jpg",
+    "spineColor": "#4a7d31"
+  },
+  {
     "id": "rw-01m5c2gd0vt2q8m7tnpzn6j5zn",
     "title": "The Culture of Narcissism",
     "author": "Christopher Lasch",
@@ -1626,17 +1154,6 @@
     "year": 2013,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/510264432/N2UUekwwNgotvceAqYFnIlBT3sVdWUfnubv2f6Mc0c0-my-c_XXvesL4.jpg",
     "spineColor": "#203220"
-  },
-  {
-    "id": "rw-01kn00t5n6wnftt8j43dka3wwv",
-    "title": "Born To Run: A Hidden Tribe, Super Athletes, And The Greatest Race The World Has Never Seen",
-    "author": "Christopher McDougall",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/15674829/MrT1W7pnaAAQgBASoCnTTf2fz8bv1r-GG_-DJAbUOcc-cover_Iq5d5qn.png",
-    "spineColor": "#24547b"
   },
   {
     "id": "rw-01knc8nj5yk659ktxjaez00q5e",
@@ -1733,28 +1250,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kmzxbpsvxjwp3p0ta4krmc2s",
-    "title": "Predictably Irrational",
-    "author": "Dan Ariely",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/31888432/x7tU35o62f14-SU5_NI1_jZ_2iXePwc0JpsiKMH88t4-cover_ETC88wt.png",
-    "spineColor": "#823526"
-  },
-  {
-    "id": "rw-01kmzxbecrv78stk7dqwtmvh8n",
-    "title": "The Upside Of Irrationality",
-    "author": "Dan Ariely",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438662574/ua6Kc2l8BDooQ6pWBgEReo-j_xTqzhklOfGJ3K88LII-cove_r18QHl6.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn0bastj88hc605asefkew3c",
     "title": "10% Happier: How I Tamed the Voice in My Head, Reduced Stress Without Losing My Edge, and Found Self-Help That Actually Works--A True Story",
     "author": "Dan Harris",
@@ -1766,37 +1261,14 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kptmmesnj782ygxwfd9bhw4j",
-    "title": "Purpose & Profit",
-    "author": "Dan Koe",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-22",
-    "year": 2025,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/359429231/rBcWY_pLsH7nWm-BO4ZQ8VyVLKp8W4pINycj2jBUbmI-cove_FEDOTcQ.png",
-    "spineColor": "#223636"
-  },
-  {
-    "id": "rw-01kn05a9ap0ty2a71rdn5ajx5r",
-    "title": "The Gap And The Gain",
-    "author": "Dan Sullivan, Benjamin Hardy",
+    "id": "rw-01kn05x8ye9p66y21dv9nt8he9",
+    "title": "Breaking the Spell: Religion as a Natural Phenomenon",
+    "author": "Daniel C. Dennett",
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-03-30",
-    "year": 2023,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/134346201/UIeseNK2v6T2hVBJsvtuka21cLVpK5uJDc14UYamIno-cove_a2iNkBS.png",
-    "spineColor": "#1e4966"
-  },
-  {
-    "id": "rw-01kn04ts630qegn17n4ndb6ebz",
-    "title": "The Talent Code: Greatness Isn't Born. It's Grown. Here's How.",
-    "author": "Daniel Coyle",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/13280825/CP4WqFcBdTHH1D4e5Qr3MFPGc7aC7EQuYNxugID3rf4-cover_pVsGqKl.png",
-    "spineColor": "#6a4444"
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749694/nk9P92-_OR93U_qU11eetS1QCORxrv058EvQsSDkvBI-cove_nNygB6z.jpg",
+    "spineColor": "#678627"
   },
   {
     "id": "rw-01kmzxf8vf7042tdja2t7gv9kj",
@@ -1942,61 +1414,6 @@
     "spineColor": "#743622"
   },
   {
-    "id": "rw-01kn0652qnq25ms5erd7f9nepz",
-    "title": "How To Save The World",
-    "author": "David Cain",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/5548978/gRm7GMd_gvBbgapcCthrJLw7Nk5uwx9fgB6OYwNGzKU-cover-5548978.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn064p494t9w8shwp2bbznd5",
-    "title": "How To Do Things",
-    "author": "David Cain",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2021,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/2433676/nB60_7OnUIlvF7vPJlkFvYZJrCo3GA3Mn6qtvdfL3hU-cover-2433676.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07xcnbwjkmkgy2js20ttbq",
-    "title": "Double Your Dating Second Edition",
-    "author": "David DeAngelo",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/85909052/whRBmHZ9ABeBXmVBHJm4NJVFQRhyIrT7IH6OdCWo8lk-cover_LiHUGjI.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07x4pz9h0w0mkjh9xt4g34",
-    "title": "Attraction Isn't A Choice",
-    "author": "David DeAngelo",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756373/TjVJfkiXpBFUjTq45LlINPOILOfAdFCypraGyiRJQco-cove_2mxMPef.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m7th71vhd9k97rasyckmf9rw",
-    "title": "The Way Of The Superior Man",
-    "author": "David Deida",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100538/fIA6TKq1GJOBJjtY17Ppi90e_o6uoklAWbS-mNwys4k-cove_E8LL8hh.png",
-    "spineColor": "#441414"
-  },
-  {
     "id": "rw-01kmzxedmf9gynxk2er2py1y03",
     "title": "Out of Character",
     "author": "David DeSteno",
@@ -2028,17 +1445,6 @@
     "year": 1998,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747671/EjSZvheLNbPGlFGp_kcYf8mQUyd9j3RIxrYr_OtAYJI-cover-cover.jpeg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn00cne55y7yedc1syde7dk9",
-    "title": "Can't Hurt Me: Master Your Mind And Defy The Odds",
-    "author": "David Goggins",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/5017116/UGsNR_13vYXY93QQrKafCyTSufmSLoam5QkFBAr3Ye0-cover-5017116.png",
-    "spineColor": "#322020"
   },
   {
     "id": "rw-01kn0403cb2rsqfxx93f9439we",
@@ -2220,17 +1626,6 @@
     "spineColor": "#7b2c24"
   },
   {
-    "id": "rw-01knhtebtk5bycpjf5b30jxknx",
-    "title": "The System: The Dating Dictionary",
-    "author": "Doc Love",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441088012/JpvdsX6Bpjh4VJqIvwqYW1vXnhOj_Kxn9ydCxIL0CJw-cove_J5t15CR.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01m5zc3zef65rpefyc0mdqc1hp",
     "title": "How to Develop a Perfect Memory",
     "author": "Dominic O'Brien",
@@ -2251,16 +1646,6 @@
     "year": 2013,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438748756/5Hr8V8hJpaU9PNmxqvHO5QGssyI5Ac1Eu8tcOcE45Yg-cove_OAe6tdN.jpg",
     "spineColor": "#227474"
-  },
-  {
-    "id": "rw-01kn05jn6jbyh0vwd4n2jwcm30",
-    "title": "You Can Have an Amazing Memory",
-    "author": "Dominic O'Brien",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/100604437/a_AuijSQ5p0Yok5lUkM8dQ7_VvFPtL82RXKBWoh2JYM-cove_UWqlCye.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn0a99nan5dxns0ck41dnmnv",
@@ -2284,17 +1669,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn74jr15mvh55xqbshs9stwd",
-    "title": "Thinking In Systems: A Primer",
-    "author": "Donella H. Meadows, Diana Wright",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/2870287/QXBJU2kaAKIjrzhnpmjF0wjHQVswnf4Ar48RMHSLvH4-cover-2870287.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn05vz15zks4yb490gy349cr",
     "title": "The War on the West",
     "author": "Douglas Murray",
@@ -2315,39 +1689,6 @@
     "year": 2019,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749579/OpQKL9_eRr9XXfqVfm503fA3FFWPWUHhZzSpDcXBk28-cover-cover.jpeg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn05vn19c66mw2asv1zv1kwj",
-    "title": "The Strange Death Of Europe: Immigration, Identity, Islam",
-    "author": "Douglas Murray",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2018,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/239547923/XKZuPuMzuIurt7DAZG6VMf1WHHQ4lu83d1wKYjLeZ9w-cove_NVOrTiA.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01m5zg99290sfm6pfj3c1r2hws",
-    "title": "Who Moved My Cheese?: An Amazing Way to Deal With Change in Your Work and in Your Life",
-    "author": "Dr. Spencer Johnson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513152337/jA35NOdb7bW4jKSelL7xermX4N6Cohly5uOtOwM2cxw-cove_rul4X93.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07apqg5rc2g0gnd0kheqw1",
-    "title": "The Myth Of Male Power",
-    "author": "Dr. Warren Farrell",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754855/0QQQ5WO-FUheqfG1buuoRXPrq894Oaoo9qMT69Lvrws-cove_ntigQ4n.png",
-    "spineColor": "#322020"
   },
   {
     "id": "rw-01kn73zhrawnrzbed783eqy02s",
@@ -2394,17 +1735,6 @@
     "spineColor": "#12123f"
   },
   {
-    "id": "rw-01kn0bgbs3kt55ptysjns1328a",
-    "title": "Six Thinking Hats",
-    "author": "Edward De Bono",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/31779609/IL7jCNFZKL6N2CLT3UTqLhutYxSM_zu_1SmX8gz3nKY-cover_8gqejc9.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn740bg1fj7v5xqhr3bh77fn",
     "title": "Rationality: From AI to Zombies",
     "author": "Eliezer Yudkowsky",
@@ -2414,17 +1744,6 @@
     "year": 2015,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439823174/kqp41tUxFHeJzqQvH3r9NBo7j29xMpRlo438m310lU8-Rati_krg3N2i.jpg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn04n3d51dr8m5bfsknqxhf4",
-    "title": "The Goal",
-    "author": "Eliyahu M. Goldratt, Jeff Cox",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/6891556/9RX2oSspXZHjqH96yMxoSIQUwno0R40b1wQMcxUeQ74-cover-6891556.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01knc8mj7fndrbxkzbvvp1rej6",
@@ -2470,28 +1789,6 @@
     "spineColor": "#866f27"
   },
   {
-    "id": "rw-01kn0bf7mxfc5ghsrnrmdcxz68",
-    "title": "Self Mastery Through Conscious Autosuggestion",
-    "author": "Emile Coué",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767014/4YHRb1yWrHDJtoOR_n351jWiugN_CelNpH-QuNIRJpo-cove_zr7pJTB.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0be0s1eyn2xr5b8274xcnw",
-    "title": "Suggestion And Autosuggestion",
-    "author": "Emile Coue, C. H. Brooks",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438766806/c3JxzA0R2O5EdNUg0IsjdUqa16EhC3FKdd3KX7M8xes-cove_0b7HY9J.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kmzx6ce3mjw8cjw9s6vw46vh",
     "title": "The AI Con",
     "author": "Emily M. Bender",
@@ -2522,17 +1819,6 @@
     "dateAdded": "2026-03-30",
     "year": 2025,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438661389/8QqUhqr9CcPkAtOyZWoAGUmo1RKfX5h3HL1NPaLXy0U-cover-cover.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn054z9nae5f55y94sn8fqsh",
-    "title": "Games People Play",
-    "author": "Eric Berne",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/8370595/1A6QcJen1Fx5wLNeVAITeYcWb60Y14oInaBiudJXOaM-cover-8370595.png",
     "spineColor": "#6a4444"
   },
   {
@@ -2569,17 +1855,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn07a950gjz76m5psvgf86qx",
-    "title": "How To Pick Up Girls!",
-    "author": "Eric Weber",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/421047737/A1y-G-nS8DpxPCexEH-HaiURZip5cXXWoKKOjg_dUtE-cove_4AWNFaC.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01m90yhm3z5x9fx9gbejgdqfy2",
     "title": "The Art of Loving",
     "author": "Erich Fromm",
@@ -2587,16 +1862,6 @@
     "category": "misc",
     "dateAdded": "2026-12-04",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/527832172/UR0apzjgaGGgbfwLHEmbHqJMFBFQQoQkjTzzVy1c2Ck-cove_5KYPZPt.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxmpcz4v387b333t3nnp9s",
-    "title": "The Branded Mind",
-    "author": "Erik Du Plessis",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438665479/bfJOImVhMIyHhDQwmrQuhDtskJKbmxWuZKQvoiNkZFs-cove_5You4Pn.png",
     "spineColor": "#6a4444"
   },
   {
@@ -2631,17 +1896,6 @@
     "year": 2021,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439822992/sV3098rQZP7TIO83eu-y7L8UBUpTV4gR74vTpGllq8k-cove_O298Msp.jpg",
     "spineColor": "#862727"
-  },
-  {
-    "id": "rw-01kn041386my443cpn24xvk1tm",
-    "title": "The Mc Kinsey Way: Using the Techniques of the World's Top Strategic Consultants to Help You and Your Business",
-    "author": "Ethan M. Rasiel",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2000,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744983/0ild7z5oCtQcIApYO_f3ZvquLUD9h25p2-SVGKZ3fwo-cove_PWoc8mJ.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m86fnd1wtcmgw595gqaxvbht",
@@ -2698,17 +1952,6 @@
     "spineColor": "#868627"
   },
   {
-    "id": "rw-01knc8qg3v2h4hesz6w5p1xet7",
-    "title": "The Game Of Life (& How To Play It)",
-    "author": "Florence Scovel Shinn",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511720/gYTml2Levy_Dh0tfVKr-IJIfnFTRdxGI8gmxcID9veU-cove_AaRqxfV.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01kn7406ydypsb4v6hs8p44jrm",
     "title": "My Life in Leadership",
     "author": "Frances Hesselbein",
@@ -2718,50 +1961,6 @@
     "year": 2010,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439823166/Y4GpVWshAwQaKVPjTJkTaLdJLBaZswxoV9hPIM72t-c-cove_eIsteus.jpg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn74h3t8fcr2yz3xd56g877n",
-    "title": "Hesselbein On Leadership",
-    "author": "Frances Hesselbein",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439825245/euKY1Ms_uo1s303yXyGCguldratDVDbTOcJBQmB7WsU-cove_0s6qFOW.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn05hvmk8qfyh2fyad1kzaxz",
-    "title": "The Art Of Memory",
-    "author": "Frances Yates",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2013,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/197591357/lNIBDnOuCir8Yf9uQfFUKAqRDK_b2pQDwiVzN8QBZOs-cove_wDrf7TY.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07w6jamfa302a5h0zsrxa6",
-    "title": "Everything Out Of Her Mouth Is A Test: A Man's Guide To Satisfying The Emotional Needs Of Women",
-    "author": "Frank B. (Because-I-Have-To-Be) Kermit",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756273/wke14srWjE0IIETqCP11eF7HLzuYflyk_pihSM-FQHs-cove_HgjopAt.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07x7re90ese9as9e3v33xh",
-    "title": "I'm A Man, That's My Job",
-    "author": "Frank B. Kermit",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756380/ntQ4CcK1OS-BmnNZrKxuKGAFSSAZD8xDGF7sk09h9uI-cove_2jjiU9f.png",
-    "spineColor": "#322020"
   },
   {
     "id": "rw-01m805x29wfeprg72drcs21jwa",
@@ -2830,17 +2029,6 @@
     "spineColor": "#7e8627"
   },
   {
-    "id": "rw-01kn03zh7kdcga3t5982rbczxb",
-    "title": "Presentation Zen: Simple Ideas On Presentation Design And Delivery (2nd Edition)",
-    "author": "Garr Reynolds",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/64243172/n36qAEkl8xgGzFe_1ZQnWUN3wFFhvA93ut0fG6iJBLU-cover_xANm8wv.png",
-    "spineColor": "#243860"
-  },
-  {
     "id": "rw-01kn741dd7mjw9nppwk2rsxc05",
     "title": "The Five Love Languages: The Secret to Love that Lasts",
     "author": "Gary D Chapman",
@@ -2861,17 +2049,6 @@
     "year": 2012,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439823363/0RYrasiwc2rBvkZkjZnHnKyCN_gbxCeXoh-tMGnpSO0-cove_CGKBiYs.jpg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0a9xetzsy7ps53602ypfyv",
-    "title": "Your Brain on Porn",
-    "author": "Gary Wilson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438763822/4uSHJ8jkHdPx24kjEoTwddExZYqfjeuZVcwydVoB9s0-cove_YFPiCOK.png",
-    "spineColor": "#322020"
   },
   {
     "id": "rw-01kn05a6aqyma017m9wdv48e2v",
@@ -2951,17 +2128,6 @@
     "spineColor": "#5f1c2e"
   },
   {
-    "id": "rw-01kn01s8m7n44qxv8myet1ry2e",
-    "title": "I Can Read You Like a Book: How to Spot the Messages and Emotions People Are Really Sending With Their Body Language",
-    "author": "Gregory Hartley, Maryann Karinch",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/272425950/QDAtc_wRlOJ6SLU8CTO_XK9mCq17TZqBjI7ZTLarzco-cove_3VTtgj0.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01m806a4b4vgq1xf81m6wadsty",
     "title": "Sense and Nonsense in Psychology",
     "author": "H. J. Eysenck",
@@ -2983,34 +2149,12 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn00h57awae8ncxcpcnxvt5k",
-    "title": "Polyester Prince: The Real Story of Dhirubhai Ambani",
-    "author": "Hamish McDonald",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438734058/R9sk60SUfPx45Yd20SBeAH5yv8qSNfa1bH7U-pJzKoI-cove_hUynPWO.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m7trhnjhfwa9h0g8wghrk028",
     "title": "Factfulness: Ten Reasons We're Wrong About The World – And Why Things Are Better Than You Think",
     "author": "Hans Rosling",
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-11-19"
-  },
-  {
-    "id": "rw-01kn05hgtfqzz4km28cjjebnt5",
-    "title": "How To Develop A Super-Power Memory",
-    "author": "Harry Lorayne",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/221166045/fIryQ0DKJYz2EwvLA_2Aq7xFB1IoudZVva3mp7Cb8YU-cove_Fi2xDgk.png",
-    "spineColor": "#592f1a"
   },
   {
     "id": "rw-01kn73z2e8fea8e1x8x1eqy95v",
@@ -3044,17 +2188,6 @@
     "year": 2016,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747365/LwxRPaoudIHxFsnuFIhI6_8BLsJ5igd-WR1NtrZbnAM-cove_qBARd90.jpg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn0bfa1gqjj2bcmzm07qpg8q",
-    "title": "Siddhartha",
-    "author": "Herman Hesse",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767033/ekaI-ImcBNgEwsc3I-1qhxSIiAADT_CMUySuGmFvHJ4-cove_RsHCJdS.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m60t976969yf08ne2gr4zmn1",
@@ -3141,17 +2274,6 @@
     "spineColor": "#12343f"
   },
   {
-    "id": "rw-01kn0c6acwtx48q9wezgb16p2r",
-    "title": "Narada-Bhakti-Sutra: The Value Of Devotion",
-    "author": "His Divine Grace A.C. Bhaktivedanta Swami Prabhupada",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438768683/3mxK6krEcZWQkAskBsKq42sW7EcF3vcrdpwwvfuByOY-cove_Hr5M0Oa.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knj3hzhj00bxh5k4hg3qdrjx",
     "title": "Teachings of Lord Chaitanya",
     "author": "His Divine Grace A.C.Bhaktivedanta Swami Prabhupada",
@@ -3183,27 +2305,6 @@
     "year": 2014,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441182863/kNiqYS0ol-rDQW_Tf3tdxh6ZIdNXu4AkpabNAFSAp0c-cover-cover.jpeg",
     "spineColor": "#60562d"
-  },
-  {
-    "id": "rw-01kn0c6qb39ptzj8vsf9fmrzzk",
-    "title": "Sri Brahma Samhita",
-    "author": "His Divine Grace Srila Bhaktisiddhanta Sarasvati Thakura",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438768754/shQN3ug4e5FZZoikRPPljGEEQm1jOY9IbpzHaumICYY-cove_N0dgQzv.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knj3gfzjrnnqmtf6vz4hh8e8",
-    "title": "The Perfection of Yoga",
-    "author": "His Divine Grace A. C. Bhaktivedanta Swami Prabhupada",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441182876/ADqbSBz0btPT8waG_rRXZSDxilDq2vq9nQ3hAX45iOY-cover-cover.jpeg",
-    "spineColor": "#865727"
   },
   {
     "id": "rw-01kmzxdy7ambxvkje543kagxp2",
@@ -3269,17 +2370,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn055pwg8g9tmmhr8e0ystz3",
-    "title": "Practical Empathy",
-    "author": "Indi Young",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/14292128/y7MjM41WwZEyMXgaW_xx6X_TiPET5tEVjoTEKCK7QIQ-cover_7VFDaWo.png",
-    "spineColor": "#868627"
-  },
-  {
     "id": "rw-01m88t73k0fcgsgnraaeznrk9h",
     "title": "Storycraft",
     "author": "Jack Hart",
@@ -3289,17 +2379,6 @@
     "year": 2021,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/524148414/KA1nYktVC_LUhwCXnSq3RD3A7EdmXUlawgRHWwTFjsE-My_C_bBWSDgS.jpg",
     "spineColor": "#744522"
-  },
-  {
-    "id": "rw-01kn0a9zwpq0zjee7d1et4eqbv",
-    "title": "Kill Your Porn & Masturbation Habit",
-    "author": "Jack Johnson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438763825/BR26G8fszRczBq5jVoyZIuu8QGsdXcwg4AfXYtGwBaE-cove_l9Z06f1.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn7404jecmfv2j6t97nkh7n6",
@@ -3313,17 +2392,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn03z9mcf7p48bv1m192sqd0",
-    "title": "Winning",
-    "author": "Jack Welch, Suzy Welch",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/200552227/ooPA-FzQkBq_DTFFu2HPlXvF8lXzGtYvVhxHiQMpbb0-cove_CaRxTc3.png",
-    "spineColor": "#866a27"
-  },
-  {
     "id": "rw-01kn057srfm0m2xxzgzhz2dwv6",
     "title": "Moral Mazes",
     "author": "Jackall, Robert",
@@ -3332,28 +2400,6 @@
     "dateAdded": "2026-03-30",
     "year": 2010,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747664/0_2Re4UMs1MmyX7HaVbz_la0tqfZ2SZRMc3UNINccWQ-cove_K67sv8W.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bgtws3px23kb307ctgg3r",
-    "title": "The Path Of Prosperity",
-    "author": "James Allen",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767144/Mzt9AalQcNgX8w9AUW-7YaMKVyi0bqbkyHsS2gijFyU-cove_zPtCNXJ.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bbtfgbqfsn6x9whddddtf",
-    "title": "Above Life's Turmoil",
-    "author": "James Allen",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438766474/CRHt4Zkpah8Kdj0XNdsKEsJVrd4oC9-O_FDV3cXrJ-I-cove_HkVO0VS.png",
     "spineColor": "#6a4444"
   },
   {
@@ -3469,60 +2515,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn74jjmfksngd6zrf4v1wh5p",
-    "title": "The Slight Edge",
-    "author": "Jeff Olson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19763530/ID2p3zgI0Odje_k3A-UBezwUQNWBDtkJ0f4iOInvZpo-cover_GgPfxX6.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m867epm3fs3dkw3253xpt63r",
-    "title": "Finding the Right Message",
-    "author": "Jennifer Havice",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-24",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/375401668/EYB7nlpWd1P0IfkDgYrzXv6E6U2f1NEddxnDINeG3lc-cove_kPBgvY9.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m89543zmp4y82j1q5vvxbr0n",
-    "title": "Ten Steps to Complex Learning",
-    "author": "Jeroen J. G. Van Merriënboer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-25",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/302666824/J-ENzGQ3X3ZKpLEMn-r9oI1Q7VcOa6zi2gZhwjh1KyI-cove_5gH2kWa.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn040zgt3e76zwm2wkdtfs1j",
-    "title": "Presenting To Win",
-    "author": "Jerry Weissman",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744978/hyAeY4kzvdH-6jB_g4fGAbwDi8L4WU9DNgmuJxnnI6I-cove_DiTfmah.png",
-    "spineColor": "#7b3124"
-  },
-  {
-    "id": "rw-01kn054bfsw8pqn7sqcf816fex",
-    "title": "Tenth Anniversary The Art Of Game Design A Book Of Lenses",
-    "author": "Jesse Schell",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/4041137/0fN_5fxDGJEeZzUDbwZJWV8g9V2p-iA-BSh8qnGxUJM-cover-4041137.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m5z9p3j91g0m3pz4sesf9mfs",
     "title": "Good to Great",
     "author": "Jim Collins",
@@ -3598,17 +2590,6 @@
     "spineColor": "#12293f"
   },
   {
-    "id": "rw-01kn74gyzp0daast7ehzkzphtg",
-    "title": "Extreme Ownership: How U.S. Navy SEALs Lead and Win",
-    "author": "Jocko Willink, Leif Babin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2018,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439825219/PwDcydQDHPHltlWKr9NkEKz5DG-C22QiFzc_Hb5AfGs-cove_k7Pz26g.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn063rhejk27d06f62h74mhh",
     "title": "How to Sell Yourself",
     "author": "Joe Girard",
@@ -3620,17 +2601,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn01sktqgmekrggf7vpy0hpk",
-    "title": "What Every Body Is Saying",
-    "author": "Joe Navarro, Marvin Karlins",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/17886799/9Mksdi8QTdhTjTyYQqYatB2gYdZd4KwuiXpbqlHnN70-cover_7hsPYte.png",
-    "spineColor": "#1e5466"
-  },
-  {
     "id": "rw-01kn076mv0qhqjd3fz2tzhfgxk",
     "title": "Dont Believe Everything You Think",
     "author": "Joe Post",
@@ -3639,17 +2609,6 @@
     "dateAdded": "2026-03-30",
     "year": 2016,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754542/wYF_hAFF9C29c6NrZZ3yYwvxou1U67GBzR5QFNw7ZmY-cover-cover.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxjw0gyh5kt072g37d8nxt",
-    "title": "Scroogenomics: Why You Shouldn'T Buy Presents For The Holidays",
-    "author": "Joel Waldfogel",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438664567/Uj629CNug8GfKXtWtEwGV0oQ1XQowIko7E8-sZ7tp2Y-cove_vjy2i62.png",
     "spineColor": "#6a4444"
   },
   {
@@ -3684,17 +2643,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01m8eqffct3z5yb70zvh2a2x1v",
-    "title": "The Road to Self-Renewal",
-    "author": "John Gardner",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-27",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/38594652/2Ke1g8H5s3Vl9VIh6NtsWJaYQxHt5B6nIi-uhKLzGdw-cover_NiQ0UpC.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knjakr59xzgwcmr6der7wzbx",
     "title": "Men Are From Mars, Women Are From Venus: The Classic Guide to Understanding the Opposite Sex",
     "author": "John Gray",
@@ -3726,17 +2674,6 @@
     "year": 2013,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/523650253/j515d-Qts_FeUECQixzraki3Hx4tx9oPgSSk4FGd9jw-cover-cover.jpeg",
     "spineColor": "#70703d"
-  },
-  {
-    "id": "rw-01kn04syesvsbn6qb629ekkwk1",
-    "title": "Brain Rules (Updated And Expanded): 12 Principles For Surviving And Thriving At Work, Home, And School",
-    "author": "John Medina",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438746736/S1z16kGXfT0im6KzYxAoB8b68hrOO4tgcPrQKH9oYP0-cove_d3LGXbf.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m7tnp8kyt850p63xbah8asja",
@@ -3777,17 +2714,6 @@
     "dateAdded": "2026-11-21",
     "year": 2024,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522901784/XDMVUBpdeifDZHnfub83f1LSu19PN3E0IliMymBQ7pg-cove_uHRY7oC.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxh0s7bv9k39qrb5xcstrm",
-    "title": "How We Decide",
-    "author": "Jonah Lehrer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/124956642/tSI4d2ypdae_sHN__ksJZj_7x_LSTseAmMS_mGyJrxs-cove_vEXItau.png",
     "spineColor": "#6a4444"
   },
   {
@@ -3877,38 +2803,6 @@
     "spineColor": "#1d3535"
   },
   {
-    "id": "rw-01knc8qwdsc0rvq6b77g5ab384",
-    "title": "The Power Of Myth",
-    "author": "Joseph Campbell, Bill Moyers",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/25943538/zfNFCEoaqEjgvza5zfecE8TRZkzUwq8Km0vggQMfhgU-cover_Q2fDos0.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m86743s2w1g2m4qnm21j4st6",
-    "title": "Style: Lessons in Clarity and Grace",
-    "author": "Joseph M. Williams, Joseph Bizup",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-24",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/225385104/y1OGjoPqkLgqESI1_10uZcDueAyLuB-61lAs_Na2BPQ-cove_umGSoCM.png",
-    "spineColor": "#144444"
-  },
-  {
-    "id": "rw-01knc8r1qmp0cnyb5qan768mmp",
-    "title": "The Power of Your Subconscious Mind",
-    "author": "Joseph Murphy",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511845/ZtUDgj2CfKaox_3qMu69wg8rvrQT9jY-xDpqhFP6b1Q-cove_aVXn14i.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m85y63jz4kasr785pp0fx9r8",
     "title": "The Adweek Copywriting Handbook: The Ultimate Guide to Writing Powerful Advertising and Marketing Copy From One of America's Top Copywriters",
     "author": "Joseph Sugarman",
@@ -3953,16 +2847,6 @@
     "spineColor": "#868627"
   },
   {
-    "id": "rw-01kn05jdqccberzktexbgn9nn5",
-    "title": "Moonwalking With Einstein",
-    "author": "Joshua Foer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/17352970/63vhIA48rqOpAI9-iCoylGWPUocpNR3EC4-fBeTZvBM-cover_KDPZHq6.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn73zszr7rwhrxnz2gycfyyr",
     "title": "Joy of Agility",
     "author": "Joshua Kerievsky",
@@ -3972,39 +2856,6 @@
     "year": 2022,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439823128/47RvNEJx0KUhOruKrcooEJCorOHuQnKFU9QJliJ7rX8-cove_R0AHZs7.jpg",
     "spineColor": "#678627"
-  },
-  {
-    "id": "rw-01kn07jxckn7wqpw5h3bj0sev0",
-    "title": "The Tao Of Badass",
-    "author": "Joshua Pellicer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438755699/HM9AlqhsI53vVzPexzxYXbP4tx_Mkb26gN6xShsVcws-cove_EQo6bOZ.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07a4y5nxwdxv1wppq7zq5a",
-    "title": "Dangerous Men And Adventurous Women",
-    "author": "Judith Arnold",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754813/__i0P8YgcdO5Iwp7AQsaYA0qlxanW0DjVv8ZWjjTVGk-cove_5NT9aCe.png",
-    "spineColor": "#866727"
-  },
-  {
-    "id": "rw-01m5zc4n4z42eh5x8y236vv6er",
-    "title": "The Body Language of Sex, Power & Aggression: How to Recognize It and How to Use It",
-    "author": "Julius Fast",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2013,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513139248/DKseAneIuGob6NVm5OaFMmfsugIG8xU0AUZStf2-znE-cove_bCEXEKo.png",
-    "spineColor": "#441414"
   },
   {
     "id": "rw-01knhmntmenrtdj7pn45dwyd9k",
@@ -4029,17 +2880,6 @@
     "spineColor": "#6d2027"
   },
   {
-    "id": "rw-01m7th6psgtf4ae697b41kp22c",
-    "title": "Never Eat Alone, Expanded and Updated: And Other Secrets to Success, One Relationship at a Time",
-    "author": "Keith Ferrazzi, Tahl Raz",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2023,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100484/X0vZ7ckJM58388Wxw2zAKxK7Z1Ht3IugG0QJh7X1K6Y-cove_8npg1zg.png",
-    "spineColor": "#744522"
-  },
-  {
     "id": "rw-01kn057hnf4y6msc5t1kn9ebej",
     "title": "Impro: Improvisation and the Theatre",
     "author": "Keith Johnstone",
@@ -4049,17 +2889,6 @@
     "year": 2012,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747657/ea8v1u-7qAHK7wIRvC1hLi-IHP8Xwd_P_7CBHf_Swr0-cover-00002.jpeg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn03yva2jz0by0cmd4b7ny2w",
-    "title": "The One Minute Manager",
-    "author": "Kenneth Blanchard, Spenser Johnson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438744876/jB0iTPfhH-qGCglh3P--sOCgQ1uqajmm6d48fLnn1Lk-cove_neUJ17M.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m8apzntndm0jebbj7w3bwg0e",
@@ -4080,28 +2909,6 @@
     "dateAdded": "2026-03-30",
     "year": 2004,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438750122/GSnsw0il-ObGwesNad5_mhvpJu9bANqFtugJj9lKzug-cove_07o0P31.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxq3ve53af2mgkkr42qmzn",
-    "title": "The Science Of Influence",
-    "author": "Kevin Hogan",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/145117112/iWMMagMnjCiGsiFsDovWtC-KLjpzdpIGk3uUjkxsa1o-cove_8eQSYlh.png",
-    "spineColor": "#865727"
-  },
-  {
-    "id": "rw-01knc8qm3m4rdtbxm1sx1x8bf2",
-    "title": "The Hero Within",
-    "author": "Korn Neesanan",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511751/E4F0GnE51M-sdVzcd7QO43TqxPsYRfSJCooyDF8xius-cove_hxaKrst.png",
     "spineColor": "#6a4444"
   },
   {
@@ -4138,17 +2945,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn054sjx6k3aqzp5hwp79v5w",
-    "title": "The Cartoon Guide To Statistics",
-    "author": "Larry Gonick",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/37271025/YSf-RcRxz0lJD4RmbnDiIq6-Oh_LaIVzhhyTP8FYhU8-cover_AxLjItn.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn07vb975p6h9rgt4j0sf3xe",
     "title": "How to Talk to Anyone: 92 Little Tricks for Big Success in Relationships",
     "author": "Leil Lowndes",
@@ -4181,17 +2977,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kmzxn4qgdg27mpteqn4te7w6",
-    "title": "The Drunkard's Walk",
-    "author": "Leonard Mlodinow",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/223858030/ZeWH9CbhNOD1tmEq1AioNN7r3vV-HWHW1JITslOzQc8-cove_J3EI1tr.png",
-    "spineColor": "#6d5120"
-  },
-  {
     "id": "rw-01m5zk019kcc2sfgr3qqjb18fc",
     "title": "The Compass of Pleasure: How Our Brains Make Fatty Foods, Orgasm, Exercise, Marijuana, Generosity, Vodka, Learning, and Gambling Feel So Good",
     "author": "Linden, David J.",
@@ -4200,28 +2985,6 @@
     "dateAdded": "2026-10-27",
     "year": 2011,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513161273/6rocrpCpUcnyq-a6rSGipWvwUfZp14WNgH3VpAnNWo0-cove_Am3qZP3.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m895b05ar0b7evym4z8vhq9e",
-    "title": "Learning as a Generative Activity",
-    "author": "Logan Fiorella, Richard E. Mayer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-25",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/27085213/CKxgDsVOIQUtRLKqQYeeIb4ZiPqlm9W8cD3wPMNp7rs-cover_YW0sGkg.png",
-    "spineColor": "#123f3f"
-  },
-  {
-    "id": "rw-01m7th6w7rde5w70hem1rwzcd9",
-    "title": "The Female Brain",
-    "author": "Louann Brizendine",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100516/05zIUYFkseqRlKsir2akDL1mFHLpJ3FDXmYrSAqtlvI-cove_5DX43e4.png",
     "spineColor": "#6a4444"
   },
   {
@@ -4257,17 +3020,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn00frkm3qmsawa2n7wjfjqd",
-    "title": "An Autobiography Or The Story Of My Experiments With Truth",
-    "author": "M. K. Gandhi, Mahadev Desai",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/33256054/BtI4WuwIlzY1-NHlF6TF4roVhibCTaS8SaXVStosW4s-cover_zzzMMEt.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knc8n36zqwc9pm2exh7f5qb5",
     "title": "The Road Less Traveled",
     "author": "M. Scott Peck",
@@ -4276,17 +3028,6 @@
     "dateAdded": "2026-04-04",
     "year": 2014,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511530/M7ydoZxBPIB9hQw6ETRS1cD6Pw8w5J19rOU9uClW7Ew-cover-cover.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn078phk7cr2zgtqajz9106m",
-    "title": "The Black Flag",
-    "author": "M.R.U",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2012,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754705/5yCQJhhCc7X7bB1Elvj9-rc0JUaDhzeKOB1wODr8RY0-cove_IP5sxgX.png",
     "spineColor": "#6a4444"
   },
   {
@@ -4331,17 +3072,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn075bp9h4074djaksf8fh33",
-    "title": "Outliers: The Story of Success",
-    "author": "Malcolm Gladwell",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/28839998/wthzlNjbRQazTkMHCMqQLq3pqNlzMMqMwRcjxrE_Xx0-cover_0vFE1tB.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn05tg9k9bvff6x4h2kn49v7",
     "title": "Meditations",
     "author": "Marcus Aurelius",
@@ -4373,16 +3103,6 @@
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-11-19"
-  },
-  {
-    "id": "rw-01m60mvng1pnmxkap46g83d18a",
-    "title": "The Confidence Game: The Psychology of the Con and Why We Fall for It Every Time",
-    "author": "Maria Konnikova",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-28",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513313799/C0SkbU6JmZBrkmsms_5ULN9_h2fK1drSnyWfbnd5r8Q-cove_H8y6Fpj.png",
-    "spineColor": "#746822"
   },
   {
     "id": "rw-01knc8ksnfd96qh2vsf84p0mqr",
@@ -4460,16 +3180,6 @@
     "year": 2011,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513160726/ESg-djSOdjgAT4zNo0JDZYmF8bMS0j_FUqt-CR-1HEM-cover-cover.jpeg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07b1n0q71kf57rbbte71qs",
-    "title": "Sexual Intelligence",
-    "author": "Marty Klein",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754894/jZqCu4rLsLgnzAl-dqot9G6XCO2-vJst-Z_908s7oGM-cove_NUEs4KR.png",
-    "spineColor": "#591a24"
   },
   {
     "id": "rw-01m85y63cm0q6ay0w8ebkrpzxv",
@@ -4567,17 +3277,6 @@
     "spineColor": "#868627"
   },
   {
-    "id": "rw-01kn07xq1tjw0zq14zf9hbdm6d",
-    "title": "Without Embarrassment: The Social Coward's Totally Fearless Seduction System",
-    "author": "Michael Pilinski",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756444/Rh2Cu9AiEaasXm5FtLnFTvS5s3WHGfVWYac8jem9ils-cove_RCLqEpy.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m7trhv7xkw19q0ph3s9nrshs",
     "title": "Human: The Science Behind What Makes Us Unique",
     "author": "Michael S. Gazzaniga",
@@ -4628,28 +3327,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn74j5j34ytt506b7qwxpybb",
-    "title": "The Elusive Obvious",
-    "author": "Moshe Feldenkrais",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439825482/-T_72whlN-78toLnNp6WTTVh3azrs7rHrspYsw7y49A-cove_W08ViDN.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn078w63hqv5cpgv775g8qn7",
-    "title": "The Venusian Arts Handbook",
-    "author": "Mystery",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19054954/3QHUkpBz_xj9Hnhi0dj0W2ziLdP30JbrhuZKT67a6tY-cover_y3gqEQI.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m62zrar7d6d8p55h0vr27sh1",
     "title": "Men in Love",
     "author": "Nancy Friday",
@@ -4661,35 +3338,14 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01m7th6n454y0725r9p6rb007p",
-    "title": "My Secret Garden: Women’s Sexual Fantasies",
-    "author": "Nancy Friday",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100481/8eOV_lQV-ZHYBn8A1wR2ZpHQ1VOQS58wDaM5hayb_XA-cove_xDezmK4.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07aswwnvtp4jj69hz8bt3m",
-    "title": "Forbidden Flowers",
-    "author": "Nancy Friday",
+    "id": "rw-01kn0bbr0mn3h7h5znnq566kza",
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-03-30",
-    "year": 2000,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754859/ImNEsO974Oot-vNYlHTx1nmAG2ONNvOdjXYQRBsu9bA-cove_6ySp3bN.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0c94xcypv5hre8vak39zdr",
-    "title": "The Value of Devotion",
-    "author": "Narada-bhakti-sutra",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438769124/0MMc0gmn6OoxcxU060OFLn6DpKifIyUJ6BEeRe0ldz0-cove_u1hgJ0U.png",
+    "year": 2001,
+    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438766469/fJqlN2Cy_s9BVhj2OEsyo7owwPKAMeAKZbbzJPF7ZGQ-cover-cover.jpeg",
     "spineColor": "#6a4444"
   },
   {
@@ -4756,50 +3412,6 @@
     "dateAdded": "2026-03-30",
     "year": 2011,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438766369/p2mifuSUOj6A0ND67E5yEqlTt0mp4eRaV2U32ffVra8-cove_uFKXM0P.jpg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bjq32ashvx2zj5bhewa2j",
-    "title": "The Six Pillars Of Self-Esteem",
-    "author": "Nathaniel Branden",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767271/QKJLmSxcqdTrqxnuixELEV4iOBY0KnZYYOCxc-qOqt0-cove_n2N6K4T.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bj1s6gv57mpfc5py290y6",
-    "title": "The Psychology Of Self-Esteem",
-    "author": "Nathaniel Branden",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767231/fF8j27gwFAFw4GngcxOgNcjt_2yi3rHIE6_KJeQ-fXQ-cove_5h6j6kn.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knhxhw3r4n2k1aghm2p440zr",
-    "title": "The Power Of Self-Esteem",
-    "author": "Nathaniel Branden",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441118144/hl2ZEC4VU6d0UFLdcsqjUpX_8jTGZut7rdNrJUCKABk-cove_Ckewe1Y.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01khdprr3412j6j3d4c3kqp3ac",
-    "title": "The Almanack Of Naval Ravikant",
-    "author": "Naval Ravikant",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/860073/ywuXPue5bGsvjMmiaqmoqC7SOpp5S6e7Y7lpy7CWR7Y-cover-860073.png",
     "spineColor": "#6a4444"
   },
   {
@@ -4875,17 +3487,6 @@
     "year": 2003,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438646544/goDLr9t6EG4SxH1B6V5JUZ-beZeCOFwK4LN8j1H6fIE-cover-cover.jpeg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn01twer7qpdg31jybb89vy3",
-    "title": "How To Make People Like You In 90 Seconds Or Less",
-    "author": "Nicholas Boothman",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/1233042/0tDuA-cnR1YJsqy7t6xojugrO3lsaHhA4ok8KyhsYBo-cover-1233042.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn07xfv7qfpbdr26b4wkx571",
@@ -5024,17 +3625,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kmzxgw7zh1x3ev96ttfs5aan",
-    "title": "Grouped: How Small Groups Of Friends Are The Key To Influence On The Social Web",
-    "author": "Paul Adams",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438663963/JH1F1SQsNlTG4BJCg0x6Y_mDwxBO-v_jUwrA7e0HSVs-cove_CZ6PTcv.png",
-    "spineColor": "#183752"
-  },
-  {
     "id": "rw-01maf898vqk818jvbnxmgjh1qh",
     "title": "Good Work: Reclaiming Your Inner Ambition",
     "author": "Paul Millerd",
@@ -5121,17 +3711,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn74j8h66pcb6c5bfsb7edqm",
-    "title": "The Lucifer Effect",
-    "author": "Philip Zimbardo",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/256774942/57xydsDSA9GDf7HS82d4ODOsfP7mFyvapvTDHQ62faI-cove_r75d9Hl.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knc8megv8ab28rszcy80dym3",
     "title": "Life Strategies",
     "author": "Phillip McGraw",
@@ -5140,17 +3719,6 @@
     "dateAdded": "2026-04-04",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511354/BTb6yiky8vTdnh-5QgrpADxNq0ny4LAsgqHRGZJdXbk-my-c_cA3bcxj.jpg",
     "spineColor": "#664141"
-  },
-  {
-    "id": "rw-01m5zmt6na9zmw0hrzfav65jjd",
-    "title": "The Phenomenon of Man",
-    "author": "Pierre Teilhard de Chardin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513167092/vZW4bPZOm0JrRpTDrl0tk0F7bXu1OHYc6s_P06ycxXk-cove_mIQXFge.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn079rhfm6t3t0gf4v71hghh",
@@ -5188,72 +3756,6 @@
     "status": "to-read",
     "category": "misc",
     "dateAdded": "2026-11-19"
-  },
-  {
-    "id": "rw-01m5zfnc2ww9qss9ngmaqbhram",
-    "title": "Positive Thinker",
-    "author": "Radheshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513150302/EuQWQelWWKuWu4p_dcUlvDPGO4EtdpayN6lm3KCNo5s-cove_36j9VTr.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m5zfn0aqfg86vx4qb80sze53",
-    "title": "Proactive Leader",
-    "author": "Radheshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513150267/ALyVP_Ae5tE-y_G4Ondcs1ihzqLiqATy_j4wp50ZSkA-cove_c9u5fl1.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m5zfms12evrbfep11fgw6dhh",
-    "title": "Victory Over Death",
-    "author": "Radheshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513150236/S_ln6vQAcnQwv2n3atXDzKUKToqv3dFsC8Ju77cilVM-cove_SdG311m.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m5zfmhcqk3szn5m22f23qqx1",
-    "title": "Self Manager",
-    "author": "Radheshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513150136/dGV1qcns5-GmDSVgZP_6hZEunc1ybXHIP5D1fROO2FM-cove_O0r8AjW.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bs1fz3s8749r6vtd8ptea",
-    "title": "Spiritual Scientist",
-    "author": "Radheshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767847/ngBngFn0yhOcdmSRV-ao3ajsLc9ZeOuzy8dE0HY5aJY-cove_powmZYh.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knhtf2nv3rzpy1m9gs5bv49r",
-    "title": "Discover Your Self",
-    "author": "Radheyshyam Das",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441088044/kI71Gs93xOMWpWt-4QaElzhw04QiM88gBO5MBJkyv7o-cove_ALpTNHo.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn04awmvq23xbkb52pd8y2e2",
@@ -5319,39 +3821,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn05x6cgp354abtakbrry0gs",
-    "title": "The Selfish Gene",
-    "author": "Richard Dawkins",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749690/cSdKyGcSoR_I98dtV9NBSDRlcGqG8R06Y2RwNCfpf64-cove_CD1i4YM.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxjr764rcm7jjqgrgd91gv",
-    "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
-    "author": "Richard H. Thaler, Cass R. Sunstein",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/143823012/-qOXEGcNMTDNvr611khwtHI6hiZL8JriqsRQaogtuh4-cove_RJw6ZoW.png",
-    "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01knc8pxrs7jb4mn5jeey4gctr",
-    "title": "The 80/20 Principle: The Secret Of Achieving More With Less",
-    "author": "Richard Koch",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/6070949/ANi7klupBzee_k7dzejhrckb2SZ4vfjBnIkgbcRSk_s-cover-6070949.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn740nf43jn3268rm3qgrh8x",
     "title": "The Art of Doing Science and Engineering",
     "author": "Richard W. Hamming",
@@ -5374,17 +3843,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn0bj757hp3yy64yyd0sc6js",
-    "title": "The Purpose Driven Life",
-    "author": "Rick Warren",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2003,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767254/3XCRCpeAxa2NCydrm17NVa8U7kJoBDob3fMYtPzSG-0-cove_KnwpsSI.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn04b29kjz9tpjzb6y3a1rb7",
     "title": "Currency Wars",
     "author": "Rickards, James",
@@ -5394,17 +3852,6 @@
     "year": 2011,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438745720/7ell1PNnghKlvzrO4oYRJFx9oMhimNAPDYmc16MLtT0-cover-cover.jpeg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m8592syp5gxy3pnke0fnt4m1",
-    "title": "The Mom Test",
-    "author": "Rob Fitzpatrick",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-23",
-    "year": 2017,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/21987959/XRSbQRjPLvklw3Jot9o0N5_xf3z0VpJ2YRu0gLfNmyk-cover_jMdA6UD.png",
-    "spineColor": "#661e39"
   },
   {
     "id": "rw-01kn0ab6dgeh71c39xqd39scne",
@@ -5451,17 +3898,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn04b5y6gx86padpdmer3xh8",
-    "title": "The Warren Buffett Way",
-    "author": "Robert G. Hagstrom",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438745730/jmFyLSejBYWz84EKijZsROwDwlfNqsK6KOMmQ7KHGJk-cove_fHE4mPn.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn06233qdhb80axhd5b22vcm",
     "title": "The 48 Laws of Power",
     "author": "Robert Greene",
@@ -5471,28 +3907,6 @@
     "year": 2000,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438750233/rlx9zHN-w96iwrHy1BfSuDHIWcw3wNWuar7uWXUrbpI-cover-cover.jpeg",
     "spineColor": "#6d2026"
-  },
-  {
-    "id": "rw-01m7th6tnj0xwxmpb074z6efbm",
-    "title": "The Art of Seduction",
-    "author": "Robert Greene",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100512/B3ro-ohHPof5kAU_AlanG_pZ0OJledhZtZ9_UuU88-8-cove_khZGwKo.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn0bjt24vxzqmyty2a0kb6hp",
-    "title": "Tough Times Never Last, But Tough People Do!",
-    "author": "Robert H. Schuller",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767272/K7T0Twxr7a4w3bAjC-dAMiHih7nISOggBdv6r7ohfxU-cove_pzYZEZX.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01knhmmh1hw6mvhm5t1kksqshe",
@@ -5517,17 +3931,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kmzxq1dqz087r0kjpjnf09pb",
-    "title": "The Power Of Persuasion",
-    "author": "Robert Levine",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19889776/qM4VMwOXiobNFrsPlmed1biyuAuD7acDz6mbV7BREGM-cover_1lVG1VI.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knhmphwk62bnsejtnydxbhcp",
     "title": "Zen and the Art of Motorcycle Maintenance: An Inquiry Into Values",
     "author": "Robert M. Pirsig",
@@ -5536,17 +3939,6 @@
     "dateAdded": "2026-04-06",
     "year": 2005,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441056270/hDijmxRA1j9R5qU7lR9ZajBdpSGDyR2t80gUcVs05E8-cov_dJiW4cu.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knc9vsk924ex1xjk2fw253ba",
-    "title": "Lila: An Inquiry Into Morals",
-    "author": "Robert M. Pirsig",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-25",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440516219/X-zLjNpXqRRrlzRgxUlKfHNR2poD1m25sW9ijEjU7Sw-cove_PZCRKcN.png",
     "spineColor": "#6a4444"
   },
   {
@@ -5572,17 +3964,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn0649pfav46atbxxpvhnwg4",
-    "title": "Nonzero: The Logic Of Human Destiny",
-    "author": "Robert Wright",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/96888523/IfLP03YPQoere6EbEssCouVszjes8MmWLAerqd1tYYc-cover_nGBznay.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn07a2asrxr8fg8dw09we82j",
     "title": "Sperm Wars",
     "author": "Robin Baker",
@@ -5591,39 +3972,6 @@
     "dateAdded": "2026-03-30",
     "year": 2006,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754809/RcSuu-tHsZytL70BpNjH9jZcxfHb0hyHMEoHtx5sn_g-cover-cover.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m7th6zn5nj2djj8efcfmggs9",
-    "title": "The Monk Who Sold His Ferrari",
-    "author": "Robin S. Sharma",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100530/UtNcUdgqE1T9f4FcJbRJZ8IJRHzpOkTDGFw7qBAR2Vg-cove_ka2NDKS.png",
-    "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01kn0bdvf7930235mft2fhc5qa",
-    "title": "Megaliving! 30 Days To A Perfect Life",
-    "author": "Robin S. Sharma",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2000,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/107782947/PLXWlp7vFV0dt4aOZ5lN07TG1UZYKLHum6IJgLXcMr4-cove_dj9GkWE.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bjyqry41c7nrw5b6gyb07",
-    "title": "Who Will Cry When You Die",
-    "author": "Robin Sharma, Norman Cousins",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/180527007/vT92f5dPgOL_iONQpoZi9loeaUkg4o6W2vNcdtmMVy4-cove_6nDrKxu.png",
     "spineColor": "#6a4444"
   },
   {
@@ -5660,27 +4008,6 @@
     "spineColor": "#263b3b"
   },
   {
-    "id": "rw-01kn0796tm7d2krw1r98ew0nnx",
-    "title": "The Rational Male",
-    "author": "Rollo Tomassi",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754751/9yRNuqlW-jUFo0HoqOWlPZIGz--JNVe3lEjibLkGTi8-cove_N3X9Nfy.png",
-    "spineColor": "#4e1c1c"
-  },
-  {
-    "id": "rw-01kn00hdegvv92hm45j2h1fw64",
-    "title": "Titan: The Life of John D. Rockefeller, Sr.",
-    "author": "Ron Chernow",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438734082/d_fk-52wARaxH6eZFLiCuAjvikujOEjvphoN2B9-Iy4-cove_dGAHfHc.png",
-    "spineColor": "#203220"
-  },
-  {
     "id": "rw-01knjakg09gqpyffw9wejepfgs",
     "title": "Bang: The Most Infamous Pickup Book In The World",
     "author": "Roosh V",
@@ -5701,17 +4028,6 @@
     "year": 2018,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754711/5qCbiELJI4MTBX1s7LlVgdhVU7nQ2nUkkaN37R4L-50-cove_YCDtej0.jpg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn079g7ajz6zxt2etcyg18pg",
-    "title": "The Best Of Roosh Volume 1",
-    "author": "Roosh Valizadeh",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754775/-tArvrCWmbFiqsFathb4vurTyeHeEa7FdwXGMepaIdY-cove_d1Y27b7.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn01v2mj8aepc1bcxqp5ah7e",
@@ -5802,17 +4118,6 @@
     "spineColor": "#322020"
   },
   {
-    "id": "rw-01kn058j6qj63ezjkf2jtkgpwn",
-    "title": "Expert Secrets: The Underground Playbook",
-    "author": "Russell Brunson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/18539157/XBuw8McPZL0l0F2uCk314AaQCFzvVDdVscTRAb-s5jM-cover_XwEdEjg.png",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01m805xgemd4y6vvqstjmhh8ba",
     "title": "The Obstacle Is the Way",
     "author": "Ryan Holiday",
@@ -5835,28 +4140,6 @@
     "spineColor": "#12303f"
   },
   {
-    "id": "rw-01kn05v6erch5dnmscwrr8kg66",
-    "title": "The Daily Stoic",
-    "author": "Ryan Holiday, Stephen Hanselman",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2017,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/12532933/w2oc2t4M483rIaLfKeQ9LTAjr3LLKtA4xQRZM6UmIpc-cover_bRwpehN.png",
-    "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01kn03pq3p33jw9wbng5bkbcy7",
-    "title": "Shape Up: Stop Running In Circles And Ship Work That Matters",
-    "author": "Ryan Singer",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/23063503/8EhPqIbLmKPoidp70pLoboRySCUnD_J7CGnWaM-UYLI-cover_oONZ3We.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kn73zz5x92nh63mwp6bz1fdg",
     "title": "Lying",
     "author": "Sam Harris",
@@ -5876,60 +4159,6 @@
     "dateAdded": "2026-03-30",
     "year": 2006,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749707/U-vcfEvjWgD11uw9uqi6isFFXJZ6wVx5Lhom3o9y5T4-cover-cover.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m7th745yqpb6am6jy1ca28g1",
-    "title": "Waking Up: A Guide to Spirituality Without Religion",
-    "author": "Sam Harris",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-19",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522100548/qiVXZi448tfkMNLgH1ZOVNYkY_wkSKvQkDaZKghr3D4-cove_ebblNaR.png",
-    "spineColor": "#275786"
-  },
-  {
-    "id": "rw-01kn05ww9g9jpc62xpm22ga2wb",
-    "title": "The End Of Faith",
-    "author": "Sam Harris",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/65260250/E4tZaot0ewFRG0cjc9Bi3wgCE8oQKJpw-q7uImfJ7HU-cover_9Ls2xLf.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn05wgfwd3b33zbmmym09dvg",
-    "title": "The Moral Landscape, How Science Can Determine Human Values",
-    "author": "Sam Harris",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/65260268/h4ctXGw5LweoDtUNijsY3Bv_fb4fEgVG9MHDhjBYl8U-cover_wJAJgz6.png",
-    "spineColor": "#594c1a"
-  },
-  {
-    "id": "rw-01kn00nf5x77h8g3r08w5383r3",
-    "title": "Made In America: My Story",
-    "author": "Sam Walton, John Huey",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438734325/vQbec-YSgoGB_1boVNxu2z0MjckXLJU6DG7Q7ojPcjo-cove_fSY6F4D.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knc8pvsfzb984sjgrj3e1tw5",
-    "title": "Self Help",
-    "author": "Samuel Smiles",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511690/R9grWRyYTdjoIXnS4E2biZLxEiQjhPS1dpP6wps0_Ko-cove_34oIXLa.png",
     "spineColor": "#6a4444"
   },
   {
@@ -5985,17 +4214,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01kn04n9zamjk3535tej83vtg6",
-    "title": "Making Things Happen",
-    "author": "Scott Berkun",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/107941089/p661YZuqOAddXmYX0dGO1MV5zwEcOsVBax9zB2lzs7g-cove_hnsHYZV.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m895q3dq66zeesf9meh9dbks",
     "title": "Get Better at Anything",
     "author": "Scott H. Young",
@@ -6005,39 +4223,6 @@
     "year": 2024,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/524174639/taNaZvjw2OQ-N2iad6Xu4_EmrAPplWJl7OsL-joSjrQ-cove_ZDuDTi3.jpg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn04w9wpbe0a7rhpqk5wgg8g",
-    "title": "Ultralearning",
-    "author": "Scott H. Young, James Clear",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2019,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/21855350/2B3DLBgHQ0yAgvTLg1MaA_bUTpG6DnIbMR6xMA0aNgs-cover_2fifbSF.png",
-    "spineColor": "#144444"
-  },
-  {
-    "id": "rw-01kn0bc1w1558ezbaq443vrt7j",
-    "title": "Get Off Your \"But",
-    "author": "Sean Stephenson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/28801007/YgNXGSc_Y-U5tIhInXYgvnOo8VNNAr2aEhSupvWFLvg-cover_gysH4x3.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn07wyjrf2dn2qmftj8krwhx",
-    "title": "Mastering Your Hidden Self, A Guide to the Huna Way: Study Guide",
-    "author": "Serge Kahili King",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438756348/5UXBSapwTYotxMBiZJmlKrxpj0SONedPhhEu3--YQQE-cove_TWjscW4.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m92nf2bfwj00bx689ehyrvjq",
@@ -6179,83 +4364,6 @@
     "spineColor": "#3b1c45"
   },
   {
-    "id": "rw-01m92g0ajs0t9xsteej9j21a8t",
-    "title": "Unleashing the Ideavirus",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/41698698/rCQ58VK099rhOsQZjQ9OjYOtdJbejguwxO7u22vA0_c-cover_50soGBP.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m92fn49jhqfc9k8jqdza7p4z",
-    "title": "We Are All Artists Now",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2012,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/405005339/WXEhQiYwbkd_0zN9xiJ9LrP8EoMEy5r5kPdg5kU0utk-cove_g8X3GeK.png",
-    "spineColor": "#505f1c"
-  },
-  {
-    "id": "rw-01m92fn2zmjcccz7wjdta1fh8h",
-    "title": "It’s Your Turn",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2014,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/61091313/3ietCf-_FTJ8x5bPpK12RO16dAkSnaFwfbf4ZrKEdCc-cover_UogvcEh.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m92fn1nb1rc7qysybd5yd948",
-    "title": "The Bootstrapper’s Bible",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/32246861/MLuFGwSivkIyKSLXF-SqQdN0J6o2OQQrR_p_Hoecd48-cover_LCtum7O.png",
-    "spineColor": "#70703d"
-  },
-  {
-    "id": "rw-01m92fn0bqdhmcgz9fr2b8v3ee",
-    "title": "Stop Stealing Dreams (What Is School For?)",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-12-05",
-    "year": 2015,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/71282431/pudqyB3rp_W4BmXPlHl9xP6tmwJHIJMylsmYjfgiyc8-cover_VDuj7NG.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn03qagvegb838k6j03tjx18",
-    "title": "The Big Moo: Stop Trying to Be Perfect and Start Being Remarkable",
-    "author": "Seth Godin",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2010,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/274433035/x7EOxXzFJ8fxdm7ArDVNo3oXpNGSQJl2cOFGuXQgI4g-cove_g9XjnMr.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knc8nx9knmfv00b10w83xdhq",
-    "title": "Creative Visualization",
-    "author": "Shakti Gawain",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2001,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/440511595/UbJU1RuNNostjjf6TEk-blb72KblTXjKC52h9IYzUZw-cove_zpTHRnH.png",
-    "spineColor": "#866027"
-  },
-  {
     "id": "rw-01kn049zzvhng49p800dhvcz9b",
     "title": "The Great Mental Models",
     "author": "Shane Parrish",
@@ -6287,16 +4395,6 @@
     "year": 2020,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438745542/c8aHB5vJwQYATr1gpIcVCp21m2otPzDSYLDOeIzzyzc-cover-cover.jpeg",
     "spineColor": "#5f1c23"
-  },
-  {
-    "id": "rw-01kn05vtppc22eazdkajp073xb",
-    "title": "An Era Of Darkness",
-    "author": "Shashi Tharoor",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/185086398/-oRGPKczfZFvcan10LrJhDCA4XAOX1jLHAqygLg8cmw-cove_xfUW43M.png",
-    "spineColor": "#564137"
   },
   {
     "id": "rw-01kmzxes2pmat9xnz6ehsx2s5q",
@@ -6353,28 +4451,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01m5zfmacf1xztrny6yggzkycw",
-    "title": "Tattva-Vivek",
-    "author": "Srila Bhaktivinode Thakura",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513150112/lWO-5tl5ciLJbTuRSQJuqGIWCtciHl9dpCFWk543eYc-cove_IWsSdSY.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn74jfxbxya7wagwa25sgy9q",
-    "title": "The Secret Pulse Of Time",
-    "author": "Stefan Klein",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19054970/JwnUAMVGbgtj4o7P6nk7WwSWTPBJZ086zPr9afrzZJo-cover_320DlcR.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01knc8mxrn6d909w9ddvvhks6b",
     "title": "Seven Habits of Highly Effective People",
     "author": "Stephen R. Covey",
@@ -6408,49 +4484,6 @@
     "spineColor": "#5b3a3a"
   },
   {
-    "id": "rw-01kn0758ps0ch51wgms6zafzbh",
-    "title": "Personal Development For Smart People",
-    "author": "Steve Pavlina",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/29365855/ZeimDAGhJiSHa4cOh_ipG3adTki25fsjklwh9SnhTCs-cover_h2UzVnT.png",
-    "spineColor": "#142244"
-  },
-  {
-    "id": "rw-01kn07vw7mzh2aw7g1dj4p9sf6",
-    "title": "The Manual",
-    "author": "Steve Santagati",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/387386428/kqLgcGSL0BMKdR1CbAne41pjZrPQtt3njS1NPbIf_d8-cove_OwVLpu3.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn04azjzgexygj7m6vkdwkw3",
-    "title": "Freakonomics: A Rogue Economist Explores The Hidden Side Of Everything",
-    "author": "Steven D. Levitt, Stephen J. Dubner",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438745714/3zioS1b3J_JXYWdm0UxF1I71NaRsmfVU8DidBuugRW8-cove_cxwH6mI.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn04at58dq52kk9qa5tnzv8m",
-    "title": "Super Freakonomics: Global Cooling, Patriotic Prostitutes, And Why Suicide Bombers Should Buy Life Insurance",
-    "author": "Steven D. Levitt, Stephen J. Dubner",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2009,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/215873960/tBRCfrCJ_HSeR7iZUY4CYcSKn8RF3KpJnpeb3qmR5L0-cove_eaDu1xh.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m5c2g6nwsn0e9dxjezg8nam8",
     "title": "The Art of Impossible",
     "author": "Steven Kotler",
@@ -6461,16 +4494,6 @@
     "year": 2020,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/510264427/XphqZhUBbJoiG_6q_OSUK0s_q10QfdveJg4K6YWNgQw-cove_5TdRuxh.jpg",
     "spineColor": "#3f3f12"
-  },
-  {
-    "id": "rw-01kn74h6d25gnhkjswmwmfby6k",
-    "title": "How The Mind Works",
-    "author": "Steven Pinker",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/439825258/YbeZ1NhtMLcF41ZERZPq1QNGLghU-yUshJEyMLuFJU0-cove_0XTsvTq.png",
-    "spineColor": "#322020"
   },
   {
     "id": "rw-01kn048myke5qqg9xgxdf0d9h8",
@@ -6589,39 +4612,6 @@
     "spineColor": "#826326"
   },
   {
-    "id": "rw-01kn040vbf64gmty4xnxvpp6bz",
-    "title": "Shut Up And Listen! The Truth About How To Communicate At Work",
-    "author": "Theo Theobald, Cary Cooper",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/182200961/1VAyncVmF6svEFn_HuXh1QOF9EtBZFPscVFi5llPaDg-cove_mv01WnM.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bd03nxg816gqbn2bz2cf8",
-    "title": "I'm Ok—You're Ok",
-    "author": "Thomas A. Harris",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/33956145/ApzvXg9d5_uFrX7PZ_9XXvHBSh1qHoiI2Ui5ZTD4Rw8-cover_Yg3aQQk.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kmzxhapxgqseaneyaf710cwp",
-    "title": "How We Know What Isn't So",
-    "author": "Thomas Gilovich",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2002,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438664149/gTV4TmZS5Wjq02Stv1sfNolipWNs8DYkWJ5fxDevtEg-cove_8IqBL4A.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01m7trhjsrhry67r8s3by7q218",
     "title": "Care of the Soul, 25th Anniversary Edition",
     "author": "Thomas Moore",
@@ -6633,17 +4623,6 @@
     "spineColor": "#28626d"
   },
   {
-    "id": "rw-01kn07x1h8agd6gx78eb9nk11q",
-    "title": "The Art of Approaching",
-    "author": "Thundercat",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2004,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/145117009/F2II8CPVRXgljj8ChXF3_f3PUQijNhDOP1Kj1tT0iYg-cove_byEstLA.png",
-    "spineColor": "#6a4444"
-  },
-  {
     "id": "rw-01kjmm3kj1ne68wy8hq1ne1d4t",
     "title": "Building a Second Brain",
     "author": "Tiago Forte",
@@ -6653,38 +4632,6 @@
     "year": 2022,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/426863269/u7YPjnMaOgAXqm6QkCztXQHy9PvudQ8MJqOTwaK2_-U-cove_LwKSgIe.jpg",
     "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01kn03zzc4rndn2s9wr805z8fw",
-    "title": "The Undercover Economist",
-    "author": "Tim Harford",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2006,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/124957169/MSLaS02m7BKfkm6eiRdjNV3delTAoJN3GAgHfNx7jfI-cove_h018lQL.png",
-    "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kmzxp2g0kr86emb328b6b8rr",
-    "title": "The Logic of Life: The Rational Economics of an Irrational World",
-    "author": "Tim Harford",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438665836/yfQRjOH_M37EfqSCIaBefBG8ecI7pqOE6d6hW2Krbpk-cove_WK0vKd7.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn74jnbkv4zyjddx1md2hs4e",
-    "title": "Think Better: An Innovator's Guide to Productive Thinking",
-    "author": "Tim Hurson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-02",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/105502173/qpMKTPI-Mkp4mLWjNTiQqlNDyZa4r2ESV_7aaZiwA1g-cove_IrHKG8Y.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01kn00s6754gcdzkwb880x6n5m",
@@ -6808,49 +4755,6 @@
     "spineColor": "#12293f"
   },
   {
-    "id": "rw-01kn0bbr0mn3h7h5znnq566kza",
-    "title": "Think and Grow Rich",
-    "author": "Unknown",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2001,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438766469/fJqlN2Cy_s9BVhj2OEsyo7owwPKAMeAKZbbzJPF7ZGQ-cover-cover.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn05xftz9y0wz5jzh8w33q94",
-    "title": "God Is Not Great: How Religion Poisons Everything",
-    "author": "Unknown",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2007,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749703/gubavV8btXienV1yTx7GG-SNDg-EOQN_CFzHegJLD3M-cove_rlMEDLk.jpg",
-    "spineColor": "#4a7d31"
-  },
-  {
-    "id": "rw-01kn05x8ye9p66y21dv9nt8he9",
-    "title": "Breaking the Spell: Religion as a Natural Phenomenon",
-    "author": "Unknown",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438749694/nk9P92-_OR93U_qU11eetS1QCORxrv058EvQsSDkvBI-cove_nNygB6z.jpg",
-    "spineColor": "#678627"
-  },
-  {
-    "id": "rw-01kn059wqjr8h5wbcwv1cyk2br",
-    "title": "Predictable Revenue: Turn Your Business Into A Sales Machine With The $100 Million Best Practices Of Salesforce.com",
-    "author": "Unknown",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438747806/2KOgoZ1Y6kwwLxRsWvoEp_gVH3Q5pr6WmJcG0zJ5srQ-cove_GSKX1Fd.jpg",
-    "spineColor": "#322020"
-  },
-  {
     "id": "rw-01kn740edk061825ksnw3g52bh",
     "title": "Sex and Culture",
     "author": "Unwin, Joseph Daniel",
@@ -6873,17 +4777,6 @@
     "spineColor": "#6a4444"
   },
   {
-    "id": "rw-01knc8pd72wa874afm24yew8z3",
-    "title": "Man's Search For Meaning",
-    "author": "Viktor E. Frankl",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-04-04",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/19054914/6PHmbl6uK4lbCNQUrJyVrVLg0Mn_rj5PC_UIw5oAONU-cover_7dxb4QS.png",
-    "spineColor": "#16293c"
-  },
-  {
     "id": "rw-01m86fnd2z7nth91x4az1trdqc",
     "title": "The Situation and the Story: The Art of Personal Narrative",
     "author": "Vivian Gornick",
@@ -6892,28 +4785,6 @@
     "dateAdded": "2026-11-24",
     "year": 2001,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/523719825/AmYw87gFNOo2kgQlNU4KhzZhTMvAO8L8BaAuc8c60KE-cov_TTbI20p.jpeg",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01m5zgewe58a9twymk2wtvy1pz",
-    "title": "The Science of Being Well",
-    "author": "Wallace D. Wattles",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-10-27",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/513152738/_jpZygFEI_TbRGUX-Eml6UzpQcQ1nRtLdQJPkBkyUIg-cove_8HOkAKN.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01kn0bjbmrshvdyy6h5v3nbv7q",
-    "title": "The Science Of Being Great",
-    "author": "Wallace D. Wattles, Ellen Mogensen",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2005,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438767259/QE7kd3PHibRohUHKEMr-GqeE27St3KXOoz6nwEJgQX4-cove_A7eHcfz.png",
     "spineColor": "#6a4444"
   },
   {
@@ -6926,16 +4797,6 @@
     "year": 2023,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438734321/DxLkIueuv9zuNayN_DQNkaQpe_Jj41gP1RHkcsGjIds-cover-cover.jpeg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn00dmexgk1sef5nzhqrjp20",
-    "title": "Steve Jobs",
-    "author": "Walter Isaacson",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438733731/a7HLn8j6qbAkWDwsJhLOVWiMO320Q6x7iUJB4Bxrnfs-cove_qrkN4uM.png",
-    "spineColor": "#6a4444"
   },
   {
     "id": "rw-01m8954kd2vbd696vy6g0stnjt",
@@ -6956,17 +4817,6 @@
     "dateAdded": "2026-11-21",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/522901787/B8t7z-AAiMiQTB8C9cKDLjUe6ZA_swrFNBJknqJqXFk-cove_rO4Kmcq.jpg",
     "spineColor": "#322020"
-  },
-  {
-    "id": "rw-01kn03yyg5xb2jd8ja3f2adp2a",
-    "title": "On Becoming A Leader",
-    "author": "Warren Bennis",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2008,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/26381066/ia3J3LCWsnbQKHrrlCOrTaHfwFZ26qOFEoBDKFmtv48-cover_erX287C.png",
-    "spineColor": "#121e3f"
   },
   {
     "id": "rw-01knc8mthbh0nm1c3d0ysnndjd",
@@ -7053,17 +4903,6 @@
     "dateAdded": "2026-12-02"
   },
   {
-    "id": "rw-01kn07b9rchd9qss40q8wfn3dr",
-    "title": "The Energies Of Men",
-    "author": "William James",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "year": 2011,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/438754889/f8LvmCRTWih7JnkcByRQU-GZ6aCr-__bZxiXECJGrP8-cove_NZDdoWE.png",
-    "spineColor": "#715436"
-  },
-  {
     "id": "rw-01m9d4t60g422wv2njyf3caqqv",
     "title": "The Parent's Tao Te Ching",
     "author": "William Martin",
@@ -7072,28 +4911,6 @@
     "dateAdded": "2026-12-09",
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/529574645/NpTsMn83UPJngAfckK2ffdCOigsPdUH5bjFacWUoEDI-cove_tNdI3b2.jpg",
     "spineColor": "#868627"
-  },
-  {
-    "id": "rw-01m8673x0e72jckgxbd9gbzz0r",
-    "title": "Motivational Interviewing: Helping People Change and Grow",
-    "author": "William R. Miller, Stephen Rollnick",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-24",
-    "year": 2023,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/318115574/0MqmmLWSyY2Yoc9U3YI71x2o6j0oZ5b3aqvnz_i06HQ-cove_OH2L39a.png",
-    "spineColor": "#12293f"
-  },
-  {
-    "id": "rw-01m89578y756gh19kkwn6ngjy4",
-    "title": "Understanding How We Learn: A Visual Guide",
-    "author": "Yana Weinstein",
-    "status": "to-read",
-    "category": "misc",
-    "dateAdded": "2026-11-25",
-    "year": 2018,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/770442/Uu-iPMq0gPxujEvyGsF59EAJipiKwYser8rwpFBVI04-cover-770442.png",
-    "spineColor": "#1e4c66"
   },
   {
     "id": "rw-01m92hfs46y8aqfca1wn54akjr",
@@ -7127,30 +4944,6 @@
     "year": 2014,
     "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/528099877/0edqLPeUtOQLBp-3Ashd-XrFIePH_7k0BPjUP0V8Fho-cover-cover.jpeg",
     "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01knj5cn51p9jt9z4tqmyqjm69",
-    "title": "The Sixteen Commandments Of Poon",
-    "author": "Chateau Heartiste",
-    "status": "read",
-    "category": "misc",
-    "dateAdded": "2026-04-06",
-    "dateRead": "2026-10-20",
-    "year": 2026,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/441187235/8uteM5cTPjhpspI1SSkwCXj45Ye7G1RzAZg0I4dqmCw-cove_No3dt65.png",
-    "spineColor": "#6a4444"
-  },
-  {
-    "id": "rw-01khxvwzxm9thnq5296zxtfbnm",
-    "title": "Hell Yeah Or No",
-    "author": "Derek Sivers",
-    "status": "read",
-    "category": "misc",
-    "dateAdded": "2026-03-30",
-    "dateRead": "2026-04-03",
-    "year": 2020,
-    "coverUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/4608076/-4paabijpCJ4x8jnU3MV68FC3SPxx0gnd0l-s8b9KXc-cover-4608076.png",
-    "spineColor": "#6d6820"
   },
   {
     "id": "rw-01kn73z9s4yk7z998h76tvhprd",
